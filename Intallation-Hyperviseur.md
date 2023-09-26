@@ -57,3 +57,9 @@ Dans notre cas nous avons besoin de 2 coeurs et 4GO de RAMpour cette machine.
 ![image](https://github.com/mux99/Admin-3/assets/92318644/593a55b5-1887-422d-b4c8-b554a8b13cd4)
 
 </details>
+
+### Lancer l'hyperviseur
+
+### Configurer ses paramètres
+
+### Se connecter à l'interface
