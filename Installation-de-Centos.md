@@ -109,5 +109,5 @@ Afin d'avoir une deuxième machine virtuelle identique il est préférable et pl
 <details>
 <summary>1. Sur l'interface web dans Machines virtuelles cliquer sur <em>Mettre sous tension</em></summary>
 
-![image](https://github.com/mux99/Admin-3/assets/92318644/9cb49be3-76a0-4fb6-a23c-4c4850800ccb)
+![image](https://github.com/mux99/Admin-3/assets/92318644/25b52797-bd3a-4ae6-800d-59c09425d71b)
 </details>
