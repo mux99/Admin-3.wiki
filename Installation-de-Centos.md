@@ -76,10 +76,38 @@ Sélectionner l'iso correspondant
 
 ### Cloner une machine virtuelle
 Afin d'avoir une deuxième machine virtuelle identique il est préférable et plus rapide/simple de clôner la machine que l'on vient de créer
+<details>
+<summary>1. Naviguer dans la banque de donnée <em>Stockage</em> -> <em>Explorateur de banque de données</em> et copier le fichier vmx de la vm à cloner</summary>
 
-<summary>5. </summary>
- 
-![image](https://github.com/mux99/Admin-3/assets/92318644/8ebcf2c0-da4f-476c-93e4-db34d35952bb)
+![image](https://github.com/mux99/Admin-3/assets/92318644/369d660a-869b-4382-8b4f-5fcfcd633865)
+</details>
+
+<details>
+<summary>2. Coller le fichier <em>vmx</em> (et les autres si besoin) de la VM dans un second dossier</summary>
+
+</details>
+
+<details>
+<summary>3. Créer une nouvelle machine virtuelle en sélectionnant cette fois <em>Enregistrer une machine virtuelle existante</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/bbdd54b4-5d4d-4f65-8a10-356607444fb0)
+</details>
+
+<details>
+<summary>4. Sélectionner le fichier <em>vmw</em> de la machine copiée et <em>Terminer</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/bbdd54b4-5d4d-4f65-8a10-356607444fb0)
+</details>
+
+<details>
+<summary>5. Renommer la VM</summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/9cb49be3-76a0-4fb6-a23c-4c4850800ccb)
 </details>
 
 ### Lancer la machine virtuelle
+<details>
+<summary>1. Sur l'interface web dans Machines virtuelles cliquer sur <em>Mettre sous tension</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/9cb49be3-76a0-4fb6-a23c-4c4850800ccb)
+</details>
