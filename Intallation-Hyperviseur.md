@@ -59,7 +59,36 @@ Dans notre cas nous avons besoin de 2 coeurs et 4GO de RAMpour cette machine.
 </details>
 
 ### Lancer l'hyperviseur
+- Cliquer simplement sur <em>power on</em>
 
 ### Configurer ses paramètres
 
 ### Se connecter à l'interface
+<details>
+<summary>1. Se connecter à l'url <em>To manage this host...<.em>.</summary></summary>
+
+Dans notre cas l'url ici est <em>https://172.16.66.129</em>
+![image](https://github.com/mux99/Admin-3/assets/92318644/58b38cb0-61f3-4f18-9df6-63c00b325ccc)
+</details>
+<details>
+<summary>2. Enter son <em>Username</em> et son <em>Password</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/dccb1bf0-efe6-4e34-b627-b777e8d5f668)
+</details>
+
+### Logs
+<details>
+<summary>1. S'authentifier avec <em>Login Name</em> et <em>Password</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/9612f8c4-459f-4edd-b60e-3923e4b9b060)
+</details>
+<details>
+<summary>1. S'authentifier avec <em>Login Name</em> et <em>Password</em> et ensuite cliquer sur <em>F2</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/9612f8c4-459f-4edd-b60e-3923e4b9b060)
+</details>
+<details>
+<summary>2.Naviguer sur l'interface de paramètrage et descendre jusqu'a la section <em>View system Logs</em> ensuite taper enter</summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/9612f8c4-459f-4edd-b60e-3923e4b9b060)
+</details>
