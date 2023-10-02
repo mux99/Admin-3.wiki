@@ -1,5 +1,3 @@
-## Virtual Box
-
 ## VMWare
 ### Créer la machine
 <details>
