@@ -88,6 +88,8 @@ Dans notre cas l'url ici est <em>https://172.16.66.129</em>
 ![image](https://github.com/mux99/Admin-3/assets/92318644/dccb1bf0-efe6-4e34-b627-b777e8d5f668)
 </details>
 
+note: <em>Vérifier que votre vmware esxi est en mode bridged</em>
+
 ### Logs
 <details>
 <summary>1. S'authentifier avec <em>Login Name</em> et <em>Password</em></summary>
@@ -104,5 +106,3 @@ Dans notre cas l'url ici est <em>https://172.16.66.129</em>
 
 ![image](https://github.com/mux99/Admin-3/assets/92318644/9612f8c4-459f-4edd-b60e-3923e4b9b060)
 </details>
-
-<em>Vérifier que votre vmware esxi est en mode bridged</em>
