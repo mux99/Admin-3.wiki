@@ -56,6 +56,20 @@ Dans notre cas nous avons besoin de 2 coeurs et 4GO de RAMpour cette machine.
 
 </details>
 
+### Passer en mode static
+<details>
+<summary>1. Sélectionner le paramètre <em>configure network management</em> dans les options avec <em>F2</em>.</summary></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/a194a813-4850-4032-9c7f-ec253f2bf2e4)
+</details>
+
+<details>
+<summary>2. Passer en mode <em>Static ipv4 address</em> en sélectionner l'option correspondante.</summary></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/be0a845d-9798-41cf-bbc7-40cecd049475)
+</details>
+
+
 ### Lancer l'hyperviseur
 - Cliquer simplement sur <em>power on</em>
 
