@@ -1,15 +1,14 @@
-## Client
+## Configuration utilisateur/réseau
 ### sudo user
 1. Passer en utilisateur root avec la commande: ``su -``
 2. Taper ``sudo visudo`` et ajouter la ligne ``user ALL=(ALL:ALL) ALL``
 
-### configuration ethernet
-1. taper ``vi /etc/sysconfig/network-scripts/ifcfg-ens192``
-2. Changer l'option ``ONBOOT=no`` en ``ONBOOT=yes``
-3. ensuite redémarrer le service ``systemctl restart network``
+### configuration internet
+1. Ajouter la ligne ``net.ipv4.ip_forward = 1`` dans le fichier ``/etc/sysctl.conf``
+Si cette ligne existe déjà avec la valeur mise a ‘0’, changez la valeur.
+2. Lancez la commande ``sysctl -p /etc/sysctl.conf``
+3. Redémarrez le service ``network service network restart``
 
-### Installation des packages
-
-
-## Web
-### Installation des packages
+## Configuration des paquets
+### Web
+### Client
