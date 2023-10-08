@@ -62,6 +62,10 @@ Il vous sera possible d'augmenter la taille de la RAM si nécessaire. En fonctio
 
 - Cliquer sur <em>add</em> en bas a gauche
 
+Ce disque sera alloué aux VM, permettant d'isoler les données et les sauvegarder sur un disque à part.
+
+Un disque supplémentaire peut être utile pour créer un environnement de test isolé, où vous pouvez déployer de nouvelles VM sans affecter les autres.
+
 ![image](https://github.com/mux99/Admin-3/assets/92318644/e2d269d3-6181-43fe-be65-a1367d98308c)
 
 - Sélectionner <em>Hard disk</em> et le type par défaut
@@ -72,7 +76,7 @@ Il vous sera possible d'augmenter la taille de la RAM si nécessaire. En fonctio
 
 </details>
 
-### Passer en mode static
+### Passer en mode Static
 <details>
 <summary>1. Sélectionner le paramètre <em>configure network management</em> dans les options avec <em>F2</em>.</summary></summary>
 
@@ -82,6 +86,9 @@ Il vous sera possible d'augmenter la taille de la RAM si nécessaire. En fonctio
 <details>
 <summary>2. Passer en mode <em>Static ipv4 address</em> en sélectionner l'option correspondante.</summary></summary>
 
+Une adresse IP statique reste constante, ce qui signifie que les autres dispositifs du réseau savent toujours où trouver votre machine. 
+
+Les serveurs, tels que les serveurs Web, les bases de données, les serveurs de messagerie, etc., sont souvent configurés avec des adresses IP statiques pour garantir que les clients puissent toujours les atteindre à la même adresse.
 ![image](https://github.com/mux99/Admin-3/assets/92318644/be0a845d-9798-41cf-bbc7-40cecd049475)
 </details>
 
@@ -104,7 +111,7 @@ Dans notre cas l'url ici est <em>https://172.16.66.129</em>
 ![image](https://github.com/mux99/Admin-3/assets/92318644/dccb1bf0-efe6-4e34-b627-b777e8d5f668)
 </details>
 
-note: <em>Vérifier que votre vmware esxi est en mode bridged</em>
+note: <em>Vérifier que votre vmware existe est en mode bridged</em>
 
 ### Logs
 <details>
@@ -118,7 +125,7 @@ note: <em>Vérifier que votre vmware esxi est en mode bridged</em>
 ![image](https://github.com/mux99/Admin-3/assets/92318644/9612f8c4-459f-4edd-b60e-3923e4b9b060)
 </details>
 <details>
-<summary>2.Naviguer sur l'interface de paramètrage et descendre jusqu'a la section <em>View system Logs</em> ensuite taper enter</summary>
+<summary>2.Naviguer sur l'interface de paramétrage et descendre jusqu'à la section <em>View system Logs</em> ensuite taper enter</summary>
 
 ![image](https://github.com/mux99/Admin-3/assets/92318644/9612f8c4-459f-4edd-b60e-3923e4b9b060)
 </details>
