@@ -27,12 +27,6 @@ De nombreuses organisations fournissent des images pour différents systèmes d'
 </details>
 
 <details>
-<summary>4. Nommer la machine virtuelle et choisir son emplacement</summary></summary>
-
-![image](https://github.com/mux99/Admin-3/assets/92318644/e1ac717f-c745-4cb2-b1a2-a62389a16ab5)
-</details>
-
-<details>
 <summary>5. Renseigner le stockage recommandé et sélectionner <em>split virtual disk into multiple files</em>pour déplacer la machine si besoin</summary></summary>
 
 ![image](https://github.com/mux99/Admin-3/assets/92318644/73aa34ac-ce86-4107-b387-880cd7f1ea63)
