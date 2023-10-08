@@ -37,9 +37,23 @@ Il est demandé de choisir une taille conséquente de 142 Go au vu de notre util
 </details>
 
 <details>
-<summary>6. Cliquer sur <em>customize hardware</em>pour attribuer différents coeurs et d'autres paramètres la machine.</summary></summary>
+<summary>6. Cliquer sur <em>customize hardware</em>pour attribuer différents cœurs et d'autres paramètres la machine.</summary></summary>
 
-Dans notre cas nous avons besoin de 2 coeurs et 4GO de RAMpour cette machine.
+Dans notre cas nous avons besoin de 2 cœurs et 4GO de RAM pour cette machine.
+Le nombre de cœurs alloué lors de la création d'une VM, détermine le nombre de cœurs de processeur virtuels que l'on attribue à cette VM. Chaque cœur représente une unité de calcul dans le processeur de la machine virtuelle. La sélection du nombre de cœurs détermine la quantité de puissance de calcul que la VM peut utiliser pour exécuter des tâches. Ce nombres impactera ses performances, toutefois donner trop de cœurs est une mauvaise idée car cela crée un surprovisionnement qui impact les performances globales du système en plus d'un utilisation inefficace des ressources.
+
+Une VM exécutant des tâches intensives en termes de calcul, comme l'analyse de données ou la virtualisation d'applications gourmandes en ressources, peut bénéficier de plusieurs cœurs. En revanche, une VM exécutant des tâches légères, comme un serveur Web simple, peut ne nécessiter qu'un seul cœur.
+
+La quantité de RAM est également un choix important, La quantité de RAM attribuée à une VM a un impact direct sur ses performances. Plus une VM dispose de RAM, plus elle peut gérer de charges de travail et d'applications simultanées sans subir de ralentissement. Si trop peu de RAM est alloué à une VM, elle peut devenir lente et inefficace.
+
+Tout comme avec les cœurs de CPU, il est important de ne pas surprovisionner la RAM. Si on attribue plus de RAM que nécessaire à une VM, on risque de gaspiller des ressources et de rendre moins de RAM disponible pour d'autres VM sur le même hôte.
+
+Il est important de comprendre quel travail que la VM exécutera. Est-ce une application gourmande en mémoire, une base de données, un serveur web, une machine virtuelle de bureau (VDI), …
+Identifiez les exigences minimales et recommandées en matière de RAM pour le système d'exploitation et les applications que vous allez exécuter dans la VM. N'hésitez pas à aller voir les recommandations du fournisseur du logiciel pour vous faire une idée des exigences techniques.
+
+Prévoyez une marge. Un projet a tendance à évoluer et demander plus de ressources, il est donc judicieux de laisser un certains nombres de ressources disponibles pour les attribuer ultérieurement.
+
+Il vous sera possible d'augmenter la taille de la RAM si nécessaire. En fonction de votre hyperviseur, il sera peut-être obligatoire d'arrêter et redémarrer votre VM si il n'est pas possible de modifier la RAM à chaud.    
 ![image](https://github.com/mux99/Admin-3/assets/92318644/987d226e-04c8-4c86-807b-5ac587147c4c)
 </details>
 
