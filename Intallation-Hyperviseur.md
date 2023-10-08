@@ -31,7 +31,7 @@ De nombreuses organisations fournissent des images pour différents systèmes d'
 
 La taille du stockage que vous choisissez dépendra de vos besoins. Il est nécessaire de les planifier pour éviter de futurs problèmes de manque d'espace disque. Il est tout de même possible d'agrandir le stockage de votre VM ultérieurement si nécessaire, mais garder à l'esprit que cela engendrera un redimensionnement du stockage virtuel et du temps d'arrêt potentiel
 
-Il est demandé de choisir une taille conséquente de 144 Go au vu de notre utilisation(faire tourner plusieurs VM sur une VM).
+Il est demandé de choisir une taille conséquente de 142 Go au vu de notre utilisation(faire tourner plusieurs VM sur une VM).
 
 ![image](https://github.com/mux99/Admin-3/assets/92318644/73aa34ac-ce86-4107-b387-880cd7f1ea63)
 </details>
