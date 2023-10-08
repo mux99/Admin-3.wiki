@@ -1,4 +1,7 @@
 ### Implémenter un "routeur"
+
+Un routeur est un composant clé de l'infrastructure réseau qui joue un rôle central dans le routage des données. Le rôle principal d'un routeur est de diriger le trafic réseau en fonction de l'adresse IP de destination. Il prend des décisions de routage pour acheminer les paquets de données entre différents réseaux.
+
 Il faut créer une machine virtuelle présente dans les deux port groups
 
 <details>
