@@ -1,8 +1,12 @@
-L'objectif ici est d'avoir deux ports groupes (VLANs) grace au vswitch
+L'objectif ici est d'avoir deux ports groupes (VLANs) grâce au vswitch
+
+Un vswitch est un composant de réseau virtuel qui permet aux VMs de communiquer entre elles et avec des réseaux externes.
 
 ## Vswitch
 
 ### Configuration
+un <em>uplink</em> est une connexion réseau montante qui relie un dispositif local (comme un commutateur ou un routeur) à un réseau étendu ou à un réseau de niveau supérieur. Ils sont essentiels pour fournir une connectivité vers d'autres réseaux et permettre aux dispositifs locaux d'accéder au réseau étendu.
+
 Dans notre cas nous n'avons qu'un seul <em>uplink</em> c'est pourquoi on utilise le vswitch de base.
 
 Il faut tout de même vérifier la configuration de ce vswitch:
@@ -30,6 +34,12 @@ Il faut tout de même vérifier la configuration de ce vswitch:
 
 ## Port groups
 ### Ajouter un port group
+
+Un port group est une entité logique qui regroupe plusieurs ports virtuels de VMs au sein d'un vswitch et de leur appliquer des règles de configuration réseau similaires, cela inclut des paramètres tels que la vitesse du réseau et les VLAN.
+
+Chaque port virtuel correspond à une interface réseau virtuelle de la VM.
+
+Un VLAN est une méthode de segmentation logique d'un réseau local (LAN) physique en plusieurs sous-réseaux virtuels indépendants au sein du même LAN.
 <details>
 <summary>1. Dans <em>Groupes de ports</em> de la section réseau cliquer sur <em>ajouter un groupe de port </summary>
 
