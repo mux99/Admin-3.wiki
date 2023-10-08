@@ -8,6 +8,10 @@
 <details>
 <summary>2. Sélectionner l'image en cliquant sur <em>use **iso** image</em> et en parcourant vos dossiers avec <em>Browse</em></summary>
 
+Une "image" est une copie virtuelle d'un système d'exploitation ou d'une machine virtuelle. Les hyperviseurs sont des logiciels qui permettent de créer et de gérer des machines virtuelles (VM) sur un serveur physique. Une image pour un hyperviseur est un modèle à partir duquel vous pouvez créer des machines virtuelles.
+
+De nombreuses organisations fournissent des images pour différents systèmes d'exploitation et hyperviseurs. Il est possible de les télécharger gratuitement depuis les sites Web officiels ou les référentiels de l'hyperviseur que vous utilisez.
+
 ![image](https://github.com/mux99/Admin-3/assets/92318644/d2b4f675-3fb8-4d01-ab96-585dabab5694)
 </details>
 
