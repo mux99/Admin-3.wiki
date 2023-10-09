@@ -9,3 +9,8 @@
 --------------------------
 
 1. [Labo 2 - accès à ESXI](https://github.com/mux99/Admin-3/wiki/labo-2-‐-accès-à-ESXI)
+1. [Labo 2 ‐ config réseau dans l'esxi](https://github.com/mux99/Admin-3/wiki/labo-2-%E2%80%90-config-r%C3%A9seau-dans-l'esxi)
+1. [Labo 2 ‐ config du stockage distant](https://github.com/mux99/Admin-3/wiki/labo-2-%E2%80%90-config-du-stockage-distant)
+1. [Labo 2 ‐ installation d'un windows server](https://github.com/mux99/Admin-3/wiki/labo-2-%E2%80%90-installation-d'un-windows-server)
+1. [Labo 2 ‐ installation des VM](https://github.com/mux99/Admin-3/wiki/labo-2-%E2%80%90-installation-des-VM)
+1. [Labo 2 ‐questions](https://github.com/mux99/Admin-3/wiki/labo-2-%E2%80%90questions)
