@@ -5,3 +5,7 @@
 1. [Configuration vswitch&port group](https://github.com/mux99/Admin-3/wiki/Configuration-du-vswitch-et-port-group)
 1. [Routeurs entre ports groupes](https://github.com/mux99/Admin-3/wiki/Routeur-entre-ports-groupes)
 1. [Déplacement en port groupe](https://github.com/mux99/Admin-3/wiki/D%C3%A9placement-en-ports-groupes)
+
+--------------------------
+
+1. [Labo 2 - accès à ESXI](https://github.com/mux99/Admin-3/wiki/labo-2-‐-accès-à-ESXI)
