@@ -17,7 +17,7 @@
 4. [A propos de GPO](https://samba.tranquil.it/doc/fr/samba_fundamentals/about_gpo.html), Samba-ad, 2022, consulté le 10/10/2023 à 13H13
 5. [Zoom sur les stratégies de groupes](https://neptunet.fr/gpo/), Admin, 29 aout 2019, consulté le 10/10/2023 à 13h17
 6. [Que sont la stratégie de groupe et les objets de stratégie de groupe (GPO) ?](https://blog.netwrix.fr/2020/09/02/que-sont-la-strategie-de-groupe-et-les-objets-de-strategie-de-groupe-gpo/), Thomas Limpens, 17 octobre 2022, consulté le 10/10/2023 à 13h30
-7. [](
+7. [Créer une stratégie de mot de passe via GPO et PSO : le tuto complet !](https://www.appvizer.fr/magazine/services-informatiques/securite-informatique/gpo-mot-de-passe), Jennifer Montérémal, 25/07/2022, consulté le 10/10/2023 à 14h
 ### Q2
 1. tmp
 ### Q3
