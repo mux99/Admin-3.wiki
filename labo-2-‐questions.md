@@ -2,7 +2,10 @@
 ## Qu’est-ce qu’une GPO? A quoi ça sert ?
 ### Globalement, c'est quoi
 GPO signifie <em>Group Policy Objects</em>. Une GPO c'est en fait une fonctionnalitée qui va permettre la gestion de la sécurité et de la configuration Windows. Ceci est principalement utilisée dans les environnements réseau d'entreprise. 
-Les GPO vont permettre aux admins réseaux de définir des règles, des paramètres et des restrictions pour les users et les PC au sein d'un environnement Windows.
+Les GPO vont permettre aux admins réseaux de définir des règles, des paramètres et des restrictions pour les users et les PC au sein d'un environnement Windows. 
+
+Les GPO vont donc simplifier la gestion réseau, assurer la cohérence et renforcer la sécurité dans un environnement informatique d'entreprise.
+"Elles permettent de définir une configuration cible de sécurité et d’installation pour l’ensemble du parc." (4)
 ### Pourquoi utiliser un GPO
 ### Les types de GPO
 ### Quel est son rôle
