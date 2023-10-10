@@ -11,9 +11,13 @@
 
 ## Sources
 ### Q1
-1. [Qu’est-ce qu’une stratégie de groupe ou GPO ?](https://www.it-connect.fr/chapitres/quest-ce-quune-strategie-de-groupe-ou-gpo/), Florian Burnel, 2015, consulté le 10/10 à 12h30
-2. [Stratégie de groupe](https://fr.wikipedia.org/wiki/Strat%C3%A9gie_de_groupe),  Wikipedia, 12 décembre 2022, consulté le 10/10 à 12h40
-3. 
+1. [Qu’est-ce qu’une stratégie de groupe ou GPO ?](https://www.it-connect.fr/chapitres/quest-ce-quune-strategie-de-groupe-ou-gpo/), Florian Burnel, 2015, consulté le 09/10/2023 à 19h30
+2. [Stratégie de groupe](https://fr.wikipedia.org/wiki/Strat%C3%A9gie_de_groupe),  Wikipedia, 12 décembre 2022, consulté le 10/10/2023 à 12h40
+3. [Qu'est-ce qu'une GPO](https://wiki-tech.io/Microsoft/Windows-Server/GPO), Wiki-tech, 2023, consulté le 10/10/2023 à 12h47
+4. [A propos de GPO](https://samba.tranquil.it/doc/fr/samba_fundamentals/about_gpo.html), Samba-ad, 2022, consulté le 10/10/2023 à 13H13
+5. [Zoom sur les stratégies de groupes](https://neptunet.fr/gpo/), Admin, 29 aout 2019, consulté le 10/10/2023 à 13h17
+6. [Que sont la stratégie de groupe et les objets de stratégie de groupe (GPO) ?](https://blog.netwrix.fr/2020/09/02/que-sont-la-strategie-de-groupe-et-les-objets-de-strategie-de-groupe-gpo/), Thomas Limpens, 17 octobre 2022, consulté le 10/10/2023 à 13h30
+7. [](
 ### Q2
 1. tmp
 ### Q3
