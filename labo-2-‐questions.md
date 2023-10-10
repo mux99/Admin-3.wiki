@@ -5,10 +5,25 @@ GPO signifie <em>Group Policy Objects</em>. Une GPO c'est en fait une fonctionna
 Les GPO vont permettre aux admins réseaux de définir des règles, des paramètres et des restrictions pour les users et les PC au sein d'un environnement Windows. 
 
 Les GPO vont donc simplifier la gestion réseau, assurer la cohérence et renforcer la sécurité dans un environnement informatique d'entreprise.
-"Elles permettent de définir une configuration cible de sécurité et d’installation pour l’ensemble du parc." (4)
+<em>"Elles permettent de définir une configuration cible de sécurité et d’installation pour l’ensemble du parc."</em> (4)
+
 ### Pourquoi utiliser un GPO
+Les différentes raisons d'utiliser une GPO sont:
+- **Une gestion centralisée**: Ils permettent une gestion centralisée des politiques, paramètres et configurations pour les utilisateurs et les ordinateurs d'un domaine Windows. Ca veut dire que les admins vont définir des règles une fois au niveau du domaine, et elles seront automatiquement appliquées à tous les membres du domaine.
+"Chaque stratégie dispose de ses propres paramètres, définis par l'administrateur système, et qui seront appliqués ensuite à des postes de travail, des serveurs ou des utilisateurs." (1)
+- **La sécuritée**: Les GPO peuvent être utilisés pour mettre en œuvre des politiques de sécurité robustes. Par exemple, ils peuvent exiger des mots de passe forts, de limiter l'accès à certaines ressources (qui sont sans doute sensibles), de chiffrer les données, etc...
+- **Moins de perte de temps**: La gestion/mise en place des systèmes et utilisateurs prend  un certain temps. Le fait de pouvoir "synchroniser" tout ca permet aux admins de se concentrer sur des tâches plus critiques.
+- **Réduction des Erreurs** : En centralisant la gestion, on réduit les risques d'erreurs humaines. A la place de configurer chaque ordi manuellement, les adminis peuvent définir des "règles" une fois et les appliquer.
+- **Déploiement de logiciels**: On peut automatiser le déploiement de logiciels sur les ordinateurs du réseau. Grace à ca on facilite la gestion des apps et mises à jour logicielles.
 ### Les types de GPO
-### Quel est son rôle
+1. En local, stratégie de groupe locale : Chaque PC Windows à sa propre stratégie de groupe locale, qui peut être config localement sur le pC. Cependant, elle est généralement utilisée pour des configurations spécifiques à un seul ordinateur et ne s'applique pas à l'ensemble du domaine. (1)
+
+2. Stratégie de groupe au niveau du site : Les GPO peuvent avoir des sites <em>Active Directory</em>. Ses paramètres affectent tous les comptes d’utilisateur et d’ordinateur de ce site spécifique, quel que soit le domaine ou l’OU auquel appartiennent les comptes. Cette démarche se base sur le sous-réseau IP dont l’ordinateur de l’utilisateur fait partie et qui est configuré à l’aide des sites et services Active Directory. (6)
+
+3. Stratégie de groupe au niveau du domaine :  il affecte tous les utilisateurs et tous les ordinateurs du domaine, dans toutes les OU qui se situent à un niveau inférieur.
+
+4. Stratégie de groupe au niveau d'une unité d'organisation (OU) : Les GPO peuvent être liées à une OU spécifique.
+Dans ce cas, il affecte tous les utilisateurs et ordinateurs de cette OU et toutes les OU en dessous (qui sont appelées OU enfants ou sous-OU).
 ### Comment l'utiliser
 
 ## Dans les User Groups, quelle est la différence entre un Security Group et un Distribution group? Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope?
