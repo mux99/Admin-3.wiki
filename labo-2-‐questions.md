@@ -1,4 +1,6 @@
 ## Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?
+## Qu’est-ce qu’une GPO? A quoi ça sert ?
+### Globalement, c'est quoi
 GPO signifie <em>Group Policy Objects</em>. Une GPO c'est en fait une fonctionnalitée qui va permettre la gestion de la sécurité et de la configuration Windows. Ceci est principalement utilisée dans les environnements réseau d'entreprise. 
 Les GPO vont permettre aux admins réseaux de définir des règles, des paramètres et des restrictions pour les users et les PC au sein d'un environnement Windows.
 ### Pourquoi utiliser un GPO
