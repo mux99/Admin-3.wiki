@@ -16,7 +16,7 @@ Les différentes raisons d'utiliser une GPO sont:
 - **Réduction des Erreurs** : En centralisant la gestion, on réduit les risques d'erreurs humaines. A la place de configurer chaque ordi manuellement, les adminis peuvent définir des "règles" une fois et les appliquer.
 - **Déploiement de logiciels**: On peut automatiser le déploiement de logiciels sur les ordinateurs du réseau. Grace à ca on facilite la gestion des apps et mises à jour logicielles.
 ### Les types de GPO
-1. En local, stratégie de groupe locale : Chaque PC Windows à sa propre stratégie de groupe locale, qui peut être config localement sur le pC. Cependant, elle est généralement utilisée pour des configurations spécifiques à un seul ordinateur et ne s'applique pas à l'ensemble du domaine. (1)
+1. En local, stratégie de groupe locale : Chaque PC Windows à sa propre stratégie de groupe locale, qui peut être config localement sur le pC. Cependant, elle est généralement utilisée pour des configurations spécifiques à un seul ordinateur et ne s'applique pas à l'ensemble du domaine. elle n’affecte que le poste de travail sur lequel elle se trouve (1)
 
 2. Stratégie de groupe au niveau du site : Les GPO peuvent avoir des sites <em>Active Directory</em>. Ses paramètres affectent tous les comptes d’utilisateur et d’ordinateur de ce site spécifique, quel que soit le domaine ou l’OU auquel appartiennent les comptes. Cette démarche se base sur le sous-réseau IP dont l’ordinateur de l’utilisateur fait partie et qui est configuré à l’aide des sites et services Active Directory. (6)
 
@@ -24,7 +24,8 @@ Les différentes raisons d'utiliser une GPO sont:
 
 4. Stratégie de groupe au niveau d'une unité d'organisation (OU) : Les GPO peuvent être liées à une OU spécifique.
 Dans ce cas, il affecte tous les utilisateurs et ordinateurs de cette OU et toutes les OU en dessous (qui sont appelées OU enfants ou sous-OU).
-### Comment l'utiliser
+### Conclusion
+En somme, les GPO facilitent la gestion des configurations système, des applications et des paramètres utilisateur dans un environnement Windows, ce qui contribue du coup à une meilleure organisation, une sécurité et une bonne efficacité dans l'entreprise.
 
 ## Dans les User Groups, quelle est la différence entre un Security Group et un Distribution group? Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope?
 
