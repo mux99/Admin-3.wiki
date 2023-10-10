@@ -8,3 +8,8 @@
 ### Comment l'utiliser
 
 ## Dans les User Groups, quelle est la différence entre un Security Group et un Distribution group? Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope?
+
+## Sources
+**Q1**
+**Q2**
+**Q3**
