@@ -1,7 +1,32 @@
 ## Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?
+### Qu'est ce?
+Les OUs sont principalement associées à la gestion des ressources et des utilisateurs au sein d'un domaine ou d'un répertoire, comme le service Active Directory de Microsoft, le service OpenLDAP, ou d'autres solutions similaires.
+
+Plus précisément, une unité organisationnelle est un conteneur dans un domaine Microsoft Active Directory qui peut contenir des utilisateurs, des groupes et des ordinateurs. Elle permet de classer les objets pour simplifier l'administration du domaine et d'appliquer des paramètres à un ensemble spécifique d'utilisateurs. Par défaut, tous les utilisateurs sont placés dans l'unité organisationnelle racine.
+
+Il est la plus petite unité par laquelle un administrateur peut affecter des paramètres de stratégie de groupe ou des autorisations de compte.
+
+### Son utilisation
+
+En fonction des besoins et de la structure de l'entreprise, une OU sera utilisée d'une certaine manière. Qu'elle soit basée sur le projet, structure ou sécurité, une OU est flexible et permettra de répondre à nos attentes.
+
+L'objectif d’une unité organisationnelle est de déléguer les tâches d’administration et les droits sur les objets d’Active Directory. Les OU sont des conteneurs administratifs. Elles contiennent des objets ayant les mêmes besoins administratifs.
+
+Elles permettent d'organiser les objets, tels que les utilisateurs, les groupes, les ordinateurs et les imprimantes de manière hiérarchique au sein d'un domaine. La hiérarchie est basée sur la structure organisationnelle de l'entreprise, ce qui facilite la gestion.
+
+Les OUs sont utilisées pour appliquer des stratégies de groupe aux objets qu'elles contiennent. Ces stratégies de groupe sont des paramètres de configuration qui peuvent être utilisés pour définir des politiques de sécurité, des paramètres du système d'exploitation et d'autres règles au niveau de l'OU. En organisant les objets en OUs, il est plus facile de rechercher et de localiser des objets dans l'annuaire.
+
+Il est possible de déléguer des autorisations de gestion sur des parties spécifiques de l'annuaire. Par exemple, un administrateur peut se voir accorder des droits de gestion uniquement sur une OU particulière sans avoir accès à l'ensemble du domaine. On utilise cela pour répartir les responsabilités. 
+
+On peut créer une représentation de notre structure organisationnelle au sein de l'annuaire, très utile pour faire du reporting et de la gestion.
+
+### Conclusion
+Les unités organisationnelles sont des composantes permettant d'organiser, de gérer et de sécuriser les objets et les ressources au sein d'un réseau informatique variable en fonction de la structure de l'organisation.
+
+
 ## Qu’est-ce qu’une GPO? A quoi ça sert ?
 ### Globalement, c'est quoi
-GPO signifie <em>Group Policy Objects</em>. Une GPO c'est en fait une fonctionnalitée qui va permettre la gestion de la sécurité et de la configuration Windows. Ceci est principalement utilisée dans les environnements réseau d'entreprise. 
+GPO signifie <em>Group Policy Objects</em>. Une GPO c'est en fait une fonctionnalité qui va permettre la gestion de la sécurité et de la configuration Windows. Ceci est principalement utilisée dans les environnements réseau d'entreprise. 
 Les GPO vont permettre aux admins réseaux de définir des règles, des paramètres et des restrictions pour les users et les PC au sein d'un environnement Windows. 
 
 Les GPO vont donc simplifier la gestion réseau, assurer la cohérence et renforcer la sécurité dans un environnement informatique d'entreprise.
@@ -13,7 +38,7 @@ Les différentes raisons d'utiliser une GPO sont:
 "Chaque stratégie dispose de ses propres paramètres, définis par l'administrateur système, et qui seront appliqués ensuite à des postes de travail, des serveurs ou des utilisateurs." (1)
 - **La sécuritée**: Les GPO peuvent être utilisés pour mettre en œuvre des politiques de sécurité robustes. Par exemple, ils peuvent exiger des mots de passe forts, de limiter l'accès à certaines ressources (qui sont sans doute sensibles), de chiffrer les données, etc...
 - **Moins de perte de temps**: La gestion/mise en place des systèmes et utilisateurs prend  un certain temps. Le fait de pouvoir "synchroniser" tout ca permet aux admins de se concentrer sur des tâches plus critiques.
-- **Réduction des Erreurs** : En centralisant la gestion, on réduit les risques d'erreurs humaines. A la place de configurer chaque ordi manuellement, les adminis peuvent définir des "règles" une fois et les appliquer.
+- **Réduction des Erreurs** : En centralisant la gestion, on réduit les risques d'erreurs humaines. A la place de configurer chaque ordi manuellement, les admins peuvent définir des "règles" une fois et les appliquer.
 - **Déploiement de logiciels**: On peut automatiser le déploiement de logiciels sur les ordinateurs du réseau. Grace à ca on facilite la gestion des apps et mises à jour logicielles.
 ### Les types de GPO
 1. En local, stratégie de groupe locale : Chaque PC Windows à sa propre stratégie de groupe locale, qui peut être config localement sur le pC. Cependant, elle est généralement utilisée pour des configurations spécifiques à un seul ordinateur et ne s'applique pas à l'ensemble du domaine. elle n’affecte que le poste de travail sur lequel elle se trouve (1)
@@ -31,6 +56,12 @@ En somme, les GPO facilitent la gestion des configurations système, des applica
 
 ## Sources
 ### Q1
+1. discussion sur un forum developpez.com d'avril 2007. https://www.developpez.net/forums/d536964/systemes/windows/windows-serveur/faire-difference-entre-groupe-unite-d-organisation/, consulté le 9/10/2023
+2. Unité organisationnelle, Dernière mise à jour: 2021-03-06, auteur inconnu, https://www.ibm.com/docs/fr/sig-and-i/5.2.3?topic=model-organization-unit, consulté le 9/10/2023
+3. Page wikipédia sur l'unité organisationnelle, https://fr.wikipedia.org/wiki/Unit%C3%A9_organisationnelle, consulté le 9/10/2023
+4. [AD DS] Les unités d’organisations, Soumis par philippe le mer, 01/03/2023 - 06:27, https://pbarth.fr/node/509, consulté le 9/10/2023
+5. Active Directory – Unité d’Organisation, publié par cybersecuritefrance, octobre 24, 2014, https://blog.devensys.com/2014/10/24/active-directory-unite-dorganisation/, consulté le 9/10/2023
+
 ### Q2
 1. [Qu’est-ce qu’une stratégie de groupe ou GPO ?](https://www.it-connect.fr/chapitres/quest-ce-quune-strategie-de-groupe-ou-gpo/), Florian Burnel, 2015, consulté le 09/10/2023 à 19h30
 2. [Stratégie de groupe](https://fr.wikipedia.org/wiki/Strat%C3%A9gie_de_groupe),  Wikipedia, 12 décembre 2022, consulté le 10/10/2023 à 12h40
