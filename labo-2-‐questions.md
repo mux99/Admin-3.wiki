@@ -1,5 +1,5 @@
 ## Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?
-### Qu'est ce?
+### Qu'est-ce?
 Les OUs sont principalement associées à la gestion des ressources et des utilisateurs au sein d'un domaine ou d'un répertoire, comme le service Active Directory de Microsoft, le service OpenLDAP, ou d'autres solutions similaires.
 
 Plus précisément, une unité organisationnelle est un conteneur dans un domaine Microsoft Active Directory qui peut contenir des utilisateurs, des groupes et des ordinateurs. Elle permet de classer les objets pour simplifier l'administration du domaine et d'appliquer des paramètres à un ensemble spécifique d'utilisateurs. Par défaut, tous les utilisateurs sont placés dans l'unité organisationnelle racine.
