@@ -40,6 +40,8 @@ Une adresse IP dynamique via dhcp lui est attribuée. C'est pourquoi il lui faut
 ![image](https://github.com/mux99/Admin-3/assets/92318644/7ff6f203-2bfd-49f6-bf96-183e4dd25951)
 </details>
 
+## Connexion VPN
+
 <details>
 <summary>4. Modifier Le mot de passe par défaut </em></summary>
 
