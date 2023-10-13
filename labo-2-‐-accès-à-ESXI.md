@@ -48,3 +48,31 @@ De nouveau dans la configuration (F2) mais cette fois <em> configure password</e
 </details>
 
 ## Connexion VPN
+
+<details>
+<summary>1.Installer <em>OpenVPN</em> via le site web</summary>
+
+Sélectionner la version en fonction du PC
+![image](https://github.com/mux99/Admin-3/assets/92318644/4ed14ca0-e56d-4c78-af14-4a10094cd7d6)
+</details>
+
+<details>
+<summary>2.Télécharger le fichier de connexion VPN pour accéder au Proxmox en cliquant sur <em>importer</em> -> <em>Importer fichier...</em></summary>
+
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/f9474b99-0841-4797-a277-825b0e5abaaf)
+</details>
+
+<details>
+<summary>3.Se connecter avec Username + mot de passe</summary>
+
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/81a13af4-a321-43ce-9918-c0ebe1ad41c8)
+</details>
+
+<details>
+<summary>4.Accéder au ESXI démarré auparavant depuis Proxmox</summary>
+
+Se connecter via naviguateur avec l'ip statique configurer ci-dessus
+![image](https://github.com/mux99/Admin-3/assets/92318644/11d4719e-11d9-4bcc-ac00-83e9573d0148)
+</details>
