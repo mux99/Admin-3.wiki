@@ -1,1 +1,47 @@
-tmp
+## Connexion Proxmox
+Proxmox permet de gérer des machines virtuelles. Nous allons donc nous connecter à Proxmox afin de configurer notre machine ESXI.
+Le but ici est de simplement se connecter à l'interface de Proxmox
+1. Se connecter à https://hyp-01.lssystem.be
+
+<details>
+<summary>2. Connexion avec son username/mot de passe attribué en sélectionnant labo dans le choix <em>"Realm"</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/a5a82b6b-d8b0-4d7a-9fc3-25850f7cda53)
+
+</details>
+
+## Lancement VM
+<details>
+<summary>1. Se connecter à sa machine virtuelle -> clic droit -> <em>start</em></summary>
+
+La machine a été attribuée par rapport à l'identifiant du groupe (4 + id grp + 1), dans mon cas c'est le groupe 22
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/f23a3c07-ae0b-4862-ab97-81a923bb05a4)
+
+</details>
+
+## Changement d'IP / modification mot de passe
+Une adresse IP dynamique via dhcp lui est attribuée. C'est pourquoi il lui faut une IP statique fixe.
+<details>
+<summary>1. Ouvrir la console depuis proxmox de nouveau clic droit -> <em>console</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/f51aa00e-930d-41df-99e5-3991c1398e6d)
+</details>
+
+<details>
+<summary>2. Aller dans la configuration de réseau du ESXI (F2 -> <em>Configure management network</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/2cd24b15-0b92-47f2-990b-b5ac0ab412ae)
+</details>
+
+<details>
+<summary>3. Sélectionner IPV4 configuration et attribuer l'adresse ip statique correspondante </em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/7ff6f203-2bfd-49f6-bf96-183e4dd25951)
+</details>
+
+<details>
+<summary>4. Modifier Le mot de passe par défaut </em></summary>
+
+De nouveau dans la configuration (F2) mais cette fois <em> configure password</em>
+</details>
