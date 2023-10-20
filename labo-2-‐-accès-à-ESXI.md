@@ -1,3 +1,5 @@
+**NOTE**: Le vpn n'ayant pas de résolution DNS, d'abord accéder au site proxmox et lancer sa machine. Retenir l'ip correspondante (défini en statique) et ensuite activer le VPN et y accéder.
+
 ## Connexion Proxmox
 Proxmox permet de gérer des machines virtuelles. Nous allons donc nous connecter à Proxmox afin de configurer notre machine ESXI.
 Le but ici est de simplement se connecter à l'interface de Proxmox
