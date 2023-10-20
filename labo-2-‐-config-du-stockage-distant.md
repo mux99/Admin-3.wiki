@@ -21,3 +21,15 @@ Ca permettra de centraliser et d'accéder aux ressources de stockage nécessaire
 </details>
 
 ## Créer un datastore
+<details>
+<summary>1. Dans la section Stockage, <em>Nouvelle banque de donnée</em> </summary>
+</details>
+<details>
+<summary>2. Sélectionner <em>Créer une banque de donnée VMFS</em> et sélectionner le disque correspondant</summary>
+
+![Capture d’écran du 2023-10-20 12-14-39](https://github.com/mux99/Admin-3/assets/92318644/58ef0bed-95bc-4903-b039-8e4c43d724a1)
+
+- Créer une banque de donnée VMFS
+- Sélectionner le disque NAS - ISCI
+- Terminer par défaut et sélectionner oui
+</details>
