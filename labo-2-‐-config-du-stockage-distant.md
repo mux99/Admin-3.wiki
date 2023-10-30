@@ -20,6 +20,13 @@ Ca permettra de centraliser et d'accéder aux ressources de stockage nécessaire
 ![image](https://github.com/mux99/Admin-3/assets/92318644/b0700c90-d449-426b-bc55-4265c41e03f5)
 </details>
 
+
+<details>
+<summary>4. Changer le “dynamic discovery” de l’adaptateur pour qu’il pointe sur l’adresse IP
+correspondant au TrueNAS. Il s’agit de l’IP .1 du subnet de votre ESXi SAN IP </summary>
+
+</details>
+
 ## Créer un datastore
 <details>
 <summary>1. Dans la section Stockage, <em>Nouvelle banque de donnée</em> </summary>
@@ -27,7 +34,8 @@ Ca permettra de centraliser et d'accéder aux ressources de stockage nécessaire
 <details>
 <summary>2. Sélectionner <em>Créer une banque de donnée VMFS</em> et sélectionner le disque correspondant</summary>
 
-![Capture d’écran du 2023-10-20 12-14-39](https://github.com/mux99/Admin-3/assets/92318644/58ef0bed-95bc-4903-b039-8e4c43d724a1)
+![image](https://github.com/mux99/Admin-3/assets/92318644/aaf28050-8447-4bff-af78-66316f154cd2)
+
 
 - Créer une banque de donnée VMFS
 - Sélectionner le disque NAS - ISCI
