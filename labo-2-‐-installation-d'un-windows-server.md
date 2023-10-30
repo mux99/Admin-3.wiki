@@ -1,5 +1,3 @@
-## consignes moodle (à delete après): 
-
 ## Créer la machine windows-server
 <details>
 <summary>1. Aller dans <em>Machines virtuelles</em> et ensuite <em>créer une machine virtuelle</em></summary>
