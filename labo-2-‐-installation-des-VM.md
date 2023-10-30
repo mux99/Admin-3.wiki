@@ -1,3 +1,28 @@
-## consignes moodle (à delete après):
-Installez également une VM Windows qui servira de poste client, et une VM Linux qui servira
-ultérieurement pour le monitoring
+Installation d'une VM Linux (monitoring) et d'une VM Windows (client)
+
+## Machine Linux 
+### Créer la machine Linux
+Suivre les mêmes étapes que pour la création de la machine windows server mais sélectionner la version et l'iso correspondant à votre iso.
+
+### Installation de centos7
+
+<details>
+<summary>1. Installer centos 7 par défaut</summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/6843b068-967a-4adf-a788-84b80761aa0e)
+
+</details>
+
+<details>
+<summary>2. Sélectionner la langue</summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/05d0932a-7b1d-48a8-87e8-b848b6d43d03)
+
+</details>
+
+<details>
+<summary>3. Sélectionner le disque</summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/f4ed6f7f-86dd-4ff9-a862-7273b86e6931)
+
+</details>
