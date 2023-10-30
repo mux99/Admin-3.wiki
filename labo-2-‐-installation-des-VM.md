@@ -26,3 +26,6 @@ Suivre les mêmes étapes que pour la création de la machine windows server mai
 ![image](https://github.com/mux99/Admin-3/assets/92318644/f4ed6f7f-86dd-4ff9-a862-7273b86e6931)
 
 </details>
+
+## Machine Windows 
+### Créer la machine Windows client
