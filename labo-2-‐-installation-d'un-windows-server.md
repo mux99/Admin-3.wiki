@@ -106,15 +106,71 @@ Il est parfois compliqué de se connecter a sa machine windows, pour cause le pr
 </details>
 
 ### Configuration du serveur local (IP, Roles et features)
+<details>
+<summary>1. Définir l'addresse ip du serveur dans les propriétés ipv4 du port ethernet correspondant</summary>
 
-- Configurer votre serveur avec un adressage IP statique dans le subnet de vos VMs
-(à vous de gérer l’adressage de ce subnet).
-- Configurer les rôles que votre serveur va tenir, et les “features” (consoles de gestion)
-qui vont avec :
-- Active Directory Domain Service
-- DNS
-- DHCP
-- File Sharing
-- Promouvoir votre serveur en tant que Domain Controller, en choisissant un nom de
-domaine dans le TLD .lab. Vous trouverez des détails sur cette partie dans le
-document de Mr. Batugowski sur l’Active Directory, disponible sur Moodle.
+</details>
+
+<details>
+<summary>2. Cliquer sur <em>Add Roles and Features</em> et sélectionner <em>Role-based or feature-based installation</summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/39a109fd-bccc-4847-82d8-5edf9e764a96)
+
+
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/f28db026-e711-49d1-ad46-f379371139d7)
+
+</details>
+
+<details>
+<summary>3. Sélectionner le serveur</summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/ee3888f9-5269-4310-ac1c-5064f31be128)
+
+</details>
+
+<details>
+<summary>4. Sélectionner les roles <em>Active Directory Domain Service</em> - <em>DHCP Server</em> - <em>DNS Server</em>  - <em>File and Storage Services</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/89a0ae32-2930-4f99-a5e0-0f9433271850)
+
+Le dashboard après ajout: 
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/40bea6ff-34da-4d55-a1a7-ba016b2c4957)
+
+</details>
+
+<details>
+<summary>5. Cliquer sur <em>Promote this serer to a domain controller</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/ea850f0f-4048-44a7-84d9-b0f45597ce9e)
+
+</details>
+
+<details>
+<summary>6. Configurer l'active directory (voir plus)</summary>
+
+Ajouter une nouvelle "foret" si pas encore créer et sépcifier un domain name
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/7a51fafb-9572-458c-97d5-d79ae8a63807)
+
+Laisser le Netbios domain name par défaut
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/de2cbcf9-b9a8-49a1-9a5e-a95c287c1bae)
+
+Spécifier la localtisation des database, ici rien a changer on laisse par défaut
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/7d34ab1f-4ec2-4a4c-9cea-38ef0b6c5cd8)
+
+Utiliser le user credential par défaut
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/35c212fa-e6d3-4c1f-bc05-9cbb3c418e67)
+
+</details>
+
+<details>
+<summary>7. Lancer l'active Directory Users and Computers app</summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/b2e887c2-1b92-4f08-af4b-811139c1be1b)
+
+</details>
