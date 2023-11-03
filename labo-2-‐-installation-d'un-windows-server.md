@@ -1,4 +1,6 @@
 ## Créer la machine windows-server
+Nous allons créer une machine virtuelle Windows Server. Cela permet d'établir un serveur Windows pour diverses applications et services.
+
 <details>
 <summary>1. Aller dans <em>Machines virtuelles</em> et ensuite <em>créer une machine virtuelle</em></summary>
 
@@ -28,6 +30,8 @@ SERVER_EVAL_x64FRE_en-us.iso) -> pour cela, dans lecteur dvd selectionner iso et
 </details>
 
 ## Configuration Windows
+Cette étape consiste à configurer les paramètres initiaux du système d'exploitation de la machine virtuelle Windows Server, comme la langue et le type de système et autre. Cette configuration assure que le serveur est prêt à être utilisé de manière personnalisée.
+
 <details>
 <summary>1. Sélectionner le clavier/language d'installation</em></summary>
 
@@ -72,6 +76,8 @@ Il est parfois compliqué de se connecter a sa machine windows, pour cause le pr
 </details>
 
 ### Configuration du serveur local (basique)
+Dans cette section, nous ajustons le fuseau horaire pour une heure précise et installons les VMware Tools pour des performances optimales de la machine virtuelle.
+
 <details>
 <summary>1. Cliquer sur <em>Configure this local server</em> et renommer le serveur logiquement a l'emplacement de la déscription + l'option <em>Change</em>.</summary>
 
@@ -106,6 +112,8 @@ Il est parfois compliqué de se connecter a sa machine windows, pour cause le pr
 </details>
 
 ### Configuration du serveur local (IP, Roles et features)
+Nous configurons l'adresse IP du serveur pour une connectivité réseau et ajoutons des rôles et fonctionnalités, tels que Active Directory, DHCP, DNS, et d'autres, pour étendre les capacités du serveur en fonction des besoins spécifiques.
+
 <details>
 <summary>1. Définir l'addresse ip du serveur dans les propriétés ipv4 du port ethernet correspondant</summary>
 Rendez-vous dans les paramètres de votre machine virtuelle et sélectionnez "Network & Internet"
