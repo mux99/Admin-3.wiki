@@ -72,3 +72,7 @@ En somme, les GPO facilitent la gestion des configurations système, des applica
 7. [Créer une stratégie de mot de passe via GPO et PSO : le tuto complet !](https://www.appvizer.fr/magazine/services-informatiques/securite-informatique/gpo-mot-de-passe), Jennifer Montérémal, 25/07/2022, consulté le 10/10/2023 à 14h
 ### Q3
 1. tmp
+
+
+## Auteur
+Auteurs : Simon Moers, Julien Meire
