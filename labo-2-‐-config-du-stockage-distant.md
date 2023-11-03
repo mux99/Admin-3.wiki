@@ -31,6 +31,9 @@ correspondant au TrueNAS. Il s’agit de l’IP .1 du subnet de votre ESXi SAN I
 </details>
 
 ## Créer un datastore
+
+Un datastore agit comme un espace de stockage virtuel où on peut stocker les fichiers de configuration, les disques virtuels et d'autres données pour le fonctionnement de nos VM. Les données stockées dans le datastore sont facilement accessibles par nos machines virtuelles, ce qui facilite la gestion.
+En créant ce datastore, on s'assure que nos machines virtuelles disposent de l'espace de stockage nécessaire pour être créer.
 <details>
 <summary>1. Dans la section Stockage, <em>Nouvelle banque de donnée</em> </summary>
 </details>
