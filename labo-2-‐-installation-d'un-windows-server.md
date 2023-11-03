@@ -194,4 +194,4 @@ Utiliser le user credential par défaut
 </details>
 
 ## Auteur
-Auteur : Simon Moers,
+Auteurs : Simon Moers,
