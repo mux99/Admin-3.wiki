@@ -33,3 +33,6 @@ Suivre les mêmes étapes que pour la création de la machine windows server mai
 ### Créer la machine Windows client
 Suivre les étapes d'installation du windows server, on va utiliser le même iso pour cette machine client.
 [Installer la machine client windows](https://github.com/mux99/Admin-3/wiki/labo-2-%E2%80%90-installation-d'un-windows-server#cr%C3%A9er-la-machine-windows-server)
+
+## Auteur
+Auteurs : Simon Moers,
