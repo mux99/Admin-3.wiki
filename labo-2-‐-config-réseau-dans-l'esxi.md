@@ -1,6 +1,9 @@
 Le but est que les machines aient les bons vlan IDs. Dans ces etapes on va donc configurer le port groupe correspondant
-## Ports group
+## Introduction
+Ce document vous guide à travers la configuration de l'infrastructure pour le TP Admin-3. Assurez-vous de suivre ces étapes pour obtenir une configuration fonctionnelle.
 
+## Ports group
+Nous allons maintenant configurer les Ports group pour garantir que nos machines virtuelles aient les bons VLAN IDs. Les VLAN IDs sont utilisés pour segmenter le trafic réseau et garantir une communication sécurisée et efficace entre nos machines virtuelles.
 <details>
 <summary>1. Se déplacer dans la configuration réseau de l’ESXi et chercher le Port Group VMs.</summary>
 
@@ -14,8 +17,10 @@ Le but est que les machines aient les bons vlan IDs. Dans ces etapes on va donc 
 </details>
 
 ## Interface réseaux VMKernel
- Configurez le VMKernel attaché au PortGroupe
-SAN avec l’adresse IP de la colonne “ESX1 SAN IP”.
+L'interface réseau VMKernel est essentielle pour gérer le trafic réseau lié au stockage réseau (SAN) de nos machines virtuelles.
+
+Configurez le VMKernel attaché au PortGroupe
+SAN avec l’adresse IP de la colonne “ESX1 SAN IP”. Dans notre cas l'ip est ```10.0.2.22```
 
 
 <details>
@@ -26,9 +31,12 @@ SAN avec l’adresse IP de la colonne “ESX1 SAN IP”.
 </details>
 
 <details>
-<summary>2. Configurer le VMKernel du PortGroupe SAN avec l’IP attribuée<em>.</summary>
+<summary>2. Configurer le VMKernel du PortGroupe SAN avec l’IP attribuée<em>. La logique dans mon cas serait l'ip ```10.0.2.1``` qui est l'ip .1 de mon ESXI SAN IP</summary>
 
-Il faut passer la configuration IPV4 en statique et attribué l'adresse correspondante 
+Il faut passer la configuration IPV4 en statique et attribué l'adresse correspondante. 
 ![image](https://github.com/mux99/Admin-3/assets/92318644/0ebd87db-5a9f-46b1-a66a-bb524e169692)
 
 </details>
+
+## Auteur
+Auteur : Simon Moers,
