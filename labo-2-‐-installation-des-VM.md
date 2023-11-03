@@ -1,4 +1,6 @@
-Installation d'une VM Linux (monitoring) et d'une VM Windows (client)
+## Introduction
+Installation d'une VM Linux (monitoring) et d'une VM Windows (client).
+Installer une VM Linux pour vérifier le réseau et une VM Windows pour faire des essais. La VM Linux regarde comment marche le réseau, tandis que la VM Windows teste le système comme le ferait un utilisateur. Cela aide à s'assurer que tout fonctionne correctement et à repérer les problèmes.
 
 ## Machine Linux 
 ### Créer la machine Linux
