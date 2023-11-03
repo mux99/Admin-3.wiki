@@ -192,3 +192,6 @@ Utiliser le user credential par défaut
 ![image](https://github.com/mux99/Admin-3/assets/92318644/b2e887c2-1b92-4f08-af4b-811139c1be1b)
 
 </details>
+
+## Auteur
+Auteur : Simon Moers,
