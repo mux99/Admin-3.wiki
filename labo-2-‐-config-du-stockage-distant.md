@@ -4,6 +4,8 @@ Dans ce cas, on un SAN distant géré par un système d'exploitation TrueNAS. ES
 Ca permettra de centraliser et d'accéder aux ressources de stockage nécessaires pour les différentes machines virtuelles.
 
 ## Adaptateur ISCI
+L'adaptateur iSCSI joue un rôle important dans notre configuration ESXi. Il nous permet de connecter ESXi au stockage distant géré par TrueNAS via le protocole iSCSI. Cela centralise l'accès au stockage dont nos machines virtuelles ont besoin.
+
 <details>
 <summary>1. Aller dans <em>Stockage</em> et ensuite sélectionner l'onglet <em>adaptateurs</em></summary>
 
@@ -16,7 +18,7 @@ Ca permettra de centraliser et d'accéder aux ressources de stockage nécessaire
 </details>
 
 <details>
-<summary>3. Modifier le Nom et Secret (ID du groupe et Secret donné) </summary>
+<summary>3. Modifier le Nom et Secret (ID du groupe et Secret donné, pour ma part ID <em>22</em> et secret: <em>superIscsiSecret</em>) </summary>
 
 ![image](https://github.com/mux99/Admin-3/assets/92318644/b0700c90-d449-426b-bc55-4265c41e03f5)
 </details>
