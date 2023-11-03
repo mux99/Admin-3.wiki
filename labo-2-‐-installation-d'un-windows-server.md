@@ -108,6 +108,24 @@ Il est parfois compliqué de se connecter a sa machine windows, pour cause le pr
 ### Configuration du serveur local (IP, Roles et features)
 <details>
 <summary>1. Définir l'addresse ip du serveur dans les propriétés ipv4 du port ethernet correspondant</summary>
+Rendez-vous dans les paramètres de votre machine virtuelle et sélectionnez "Network & Internet"
+Cliquez ensuite sur "change adapter connection"
+
+![ipv4](https://github.com/mux99/Admin-3/assets/71373002/6b8a0ab1-bf93-4d4b-9147-95ebc6268947)
+
+Sélectionner le port souhaité en faisant un clic droit (dans notre cas, sur Ethernet0) puis cliquez sur "properties"
+
+![ipv42](https://github.com/mux99/Admin-3/assets/71373002/a09f511f-e6cd-4527-ad22-fb064736cbf2)
+
+Dans la liste déroulante, sélectionnez "Internet Protocol Version 4(TCP/IPv4)" puis cliquez sur "properties"
+
+![ipv43](https://github.com/mux99/Admin-3/assets/71373002/835da106-7302-4c2d-98a9-d32027abc2e9)
+
+Définissez ensuite l'adresse IP voulue en cochant "Use the following IP address"
+Dans notre cas, nous sommes dans le vlan 223 donc notre adresse doit commencer par 172.31.223.XXX, où XXX peuvent prendre les valeurs souhaités. Attention à ne pas attribuer deux fois la même adresse IP avec une autre de vos machines
+
+![ipv44](https://github.com/mux99/Admin-3/assets/71373002/e194c98e-fff8-490b-b144-4dfe5c8e06ab)
+
 
 </details>
 
