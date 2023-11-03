@@ -31,7 +31,7 @@ SAN avec l’adresse IP de la colonne “ESX1 SAN IP”. Dans notre cas l'ip est
 </details>
 
 <details>
-<summary>2. Configurer le VMKernel du PortGroupe SAN avec l’IP attribuée<em>. La logique dans mon cas serait l'ip ```10.0.2.1``` qui est l'ip .1 de mon ESXI SAN IP</summary>
+<summary>2. Configurer le VMKernel du PortGroupe SAN avec l’IP attribuée<em>. La logique dans mon cas serait l'ip 10.0.2.1 qui est l'ip .1 de mon ESXI SAN IP</summary>
 
 Il faut passer la configuration IPV4 en statique et attribué l'adresse correspondante. 
 ![image](https://github.com/mux99/Admin-3/assets/92318644/0ebd87db-5a9f-46b1-a66a-bb524e169692)
