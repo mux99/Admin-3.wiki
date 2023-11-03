@@ -47,3 +47,6 @@ En créant ce datastore, on s'assure que nos machines virtuelles disposent de l'
 - Sélectionner le disque NAS - ISCI
 - Terminer par défaut et sélectionner oui
 </details>
+
+## Auteur
+Auteur : Simon Moers,
