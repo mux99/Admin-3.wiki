@@ -1,3 +1,4 @@
+## Introduction
 Pour créer des machines virtuelles, on abesoin d'un datastore, pour stocker les fichiers de configuration et les fichiers de disques des VMs. 
 Dans ce cas, on un SAN distant géré par un système d'exploitation TrueNAS. ESXi accédera à ce stockage distant via le protocole iSCSI. 
 Ca permettra de centraliser et d'accéder aux ressources de stockage nécessaires pour les différentes machines virtuelles.
