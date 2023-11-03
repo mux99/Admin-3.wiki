@@ -1,8 +1,12 @@
 **NOTE**: Le vpn n'ayant pas de résolution DNS, d'abord accéder au site proxmox et lancer sa machine. Retenir l'ip correspondante (défini en statique) et ensuite activer le VPN et y accéder.
 
+## Introduction
+Ce document permet la gestion de la configuration de l'infrastructure afin d'accéder premièrement à ESXI.
+
 ## Connexion Proxmox
 Proxmox permet de gérer des machines virtuelles. Nous allons donc nous connecter à Proxmox afin de configurer notre machine ESXI.
-Le but ici est de simplement se connecter à l'interface de Proxmox
+Le but ici est de simplement se connecter à l'interface de Proxmox.
+
 1. Se connecter à https://hyp-01.lssystem.be
 
 <details>
@@ -50,6 +54,7 @@ De nouveau dans la configuration (F2) mais cette fois <em> configure password</e
 </details>
 
 ## Connexion VPN
+Le VPN utilisé n'a pas toujours de résolution DNS. Par conséquent, il est essentiel de suivre une séquence précise pour accéder à Proxmox et configurer l'adresse IP statique. Ensuite, vous pourrez activer le VPN pour accéder aux ressources nécessaires.
 
 <details>
 <summary>1.Installer <em>OpenVPN</em> via le site web</summary>
@@ -78,3 +83,6 @@ Sélectionner la version en fonction du PC
 Se connecter via naviguateur avec l'ip statique configurer ci-dessus
 ![image](https://github.com/mux99/Admin-3/assets/92318644/11d4719e-11d9-4bcc-ac00-83e9573d0148)
 </details>
+
+## Auteurs
+Auteurs : Simon Moers, 
