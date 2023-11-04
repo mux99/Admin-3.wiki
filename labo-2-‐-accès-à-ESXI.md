@@ -3,6 +3,8 @@
 ## Introduction
 Ce document permet la gestion de la configuration de l'infrastructure afin d'accéder premièrement à ESXI.
 
+VMware ESXi est un système d'exploitation de type bare-metal conçu pour la virtualisation de serveurs. Il permet de créer et de gérer des machines virtuelles sur un serveur physique sans devoir posséder de système d'exploitation hôte complet. Cette pratique permet d'améliorer l'efficacité et la flexibilité de l'infrastructure informatique.
+
 ## Connexion Proxmox
 Proxmox permet de gérer des machines virtuelles. Nous allons donc nous connecter à Proxmox afin de configurer notre machine ESXI.
 Le but ici est de simplement se connecter à l'interface de Proxmox.
@@ -28,6 +30,9 @@ La machine a été attribuée par rapport à l'identifiant du groupe (4 + id grp
 
 ## Changement d'IP / modification mot de passe
 Une adresse IP dynamique via dhcp lui est attribuée. C'est pourquoi il lui faut une IP statique fixe.
+
+Le serveur DHCP alloue une adresse IP à la machine pour une durée définie. Une fois le délais expiré, la machine doit renouveler son adresse IP en renvoyant une nouvelle demande au serveur. Il est plus facile de lui attribuer une adresse statique pour toujours s'y connecter avec la même adresse, plutôt que de devoir vérifier sa nouvelle adresse avant de la joindre.
+
 <details>
 <summary>1. Ouvrir la console depuis proxmox de nouveau clic droit -> <em>console</em></summary>
 
@@ -54,6 +59,11 @@ De nouveau dans la configuration (F2) mais cette fois <em> configure password</e
 </details>
 
 ## Connexion VPN
+
+L'utilisation d'un VPN va créer un tunnel chiffré par lequel transiteront les données, permettant de les protégées contre les interceptions.
+Le VPN permet également d'authentifier ses utilisateurs pour que seul ceux ayant la légitimité de l'utiliser, puissent le faire.
+De plus, grâce à lui, nous pouvons nous connecter à notre serveur ESXi depuis n'importe où tant que nous disposons d'une connexion internet.
+
 Le VPN utilisé n'a pas toujours de résolution DNS. Par conséquent, il est essentiel de suivre une séquence précise pour accéder à Proxmox et configurer l'adresse IP statique. Ensuite, vous pourrez activer le VPN pour accéder aux ressources nécessaires.
 
 <details>
@@ -85,4 +95,4 @@ Se connecter via naviguateur avec l'ip statique configurer ci-dessus
 </details>
 
 ## Auteurs
-Auteurs : Simon Moers, 
+Auteurs : Simon Moers, Meire Julien
