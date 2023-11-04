@@ -14,3 +14,7 @@
 1. [Labo 2 ‐ installation d'un windows server](https://github.com/mux99/Admin-3/wiki/labo-2-%E2%80%90-installation-d'un-windows-server)
 1. [Labo 2 ‐ installation des VM](https://github.com/mux99/Admin-3/wiki/labo-2-%E2%80%90-installation-des-VM)
 1. [Labo 2 ‐questions](https://github.com/mux99/Admin-3/wiki/labo-2-%E2%80%90questions)
+
+--------------------------
+
+1. [Labo 3 - Prérequis](https://github.com/mux99/Admin-3/wiki/pr%C3%A9requis)
