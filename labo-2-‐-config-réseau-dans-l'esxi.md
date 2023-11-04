@@ -19,6 +19,10 @@ Nous allons maintenant configurer les Ports group pour garantir que nos machines
 ## Interface réseaux VMKernel
 L'interface réseau VMKernel est essentielle pour gérer le trafic réseau lié au stockage réseau (SAN) de nos machines virtuelles.
 
+Elle isole le trafic de données basiques du trafic de données de stockage, garantissant qu'elles n'entrent pas en conflit.
+Elle permet d'apporter des règles de sécurité comme de l'authentification et du chiffrement.
+Permet de gérer le trafic de cluster permettant de garantir une disponibilité pour les données stockées. 
+
 Configurez le VMKernel attaché au PortGroupe
 SAN avec l’adresse IP de la colonne “ESX1 SAN IP”. Dans notre cas l'ip est ```10.0.2.22```
 
@@ -39,4 +43,4 @@ Il faut passer la configuration IPV4 en statique et attribué l'adresse correspo
 </details>
 
 ## Auteur
-Auteur : Simon Moers,
+Auteur : Simon Moers, Julien Meire
