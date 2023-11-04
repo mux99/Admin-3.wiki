@@ -1,4 +1,4 @@
-# group
+# groupe
 | nom | github |
 | --- | --- |
 | Julien Meire | [julienmeire](https://github.com/julienmeire) |
