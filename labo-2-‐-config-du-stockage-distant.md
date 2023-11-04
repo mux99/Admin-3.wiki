@@ -5,6 +5,7 @@ Ca permettra de centraliser et d'accéder aux ressources de stockage nécessaire
 
 ## Adaptateur ISCI
 L'adaptateur iSCSI joue un rôle important dans notre configuration ESXi. Il nous permet de connecter ESXi au stockage distant géré par TrueNAS via le protocole iSCSI. Cela centralise l'accès au stockage dont nos machines virtuelles ont besoin.
+Une fois connecté au stockage via l'ISCI, nous pouvons permettre au serveur d'accéder aux volumes de stockage et de les utiliser comme disques locaux.
 
 <details>
 <summary>1. Aller dans <em>Stockage</em> et ensuite sélectionner l'onglet <em>adaptateurs</em></summary>
