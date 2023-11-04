@@ -202,4 +202,4 @@ Utiliser le user credential par défaut
 </details>
 
 ## Auteur
-Auteurs : Simon Moers,
+Auteurs : Simon Moers, Julien Meire
