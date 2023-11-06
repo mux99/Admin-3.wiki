@@ -54,6 +54,40 @@ En somme, les GPO facilitent la gestion des configurations système, des applica
 
 ## Dans les User Groups, quelle est la différence entre un Security Group et un Distribution group? Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope?
 
+### C'est quoi
+Les groupes rassemblent des object d'active directories comme des ordinateurs, des utilisateurs ou d'autres groupes. On utilise les groupes pour aider l'administration de réseaux informatiques en facilitant l'attribution de privilèges et en gérant le partage d'informations.
+
+Il existe plusieurs types de groupes, des groupes locaux (qui ne sont pas abordés dans cette section) des groupes de distribution et des groupes de sécurité. Ces groupes sont utilisés à des fins différentes en fonction des besoins. Tous les groupes ont aussi un scope, qui détermine le type d'objet que le groupe peut contenir ainsi que le type de groupe dont il peut faire partie.
+
+### Différence entre security et distribution groups
+
+De manière générale, les security groups sont utilisés pour gérer l'attribution de privilèges et l'accès à des ressources partagées. Les utilisateurs étant membre d'un security group auront les privilèges et accès liés à ce groupe.
+
+Les distribution groups sont utilisés pour envoyer des mails aux membres du group sans avoir à les encoder manuellement.
+
+### Groupe scope
+
+En plus d'un type distribution ou security, les groupes sont aussi attribués un scope qui va contrôler ce que le groupe peut contenir et ce qui peut contenir le groupe. Le scope gère aussi en quoi l'on peut le convertir. Il existe trois scopes différents, Universel, Global et domaine local.
+
+### Scope domaine local
+Le scope de domain local est limité à son propre domaine. L'objectif principal d'un scope domaine local est d'assigner des permissions aux ressources locales.
+
+peut-être membre d'un groupe de domaine local :
+- Objects venant du même domaine
+- Groupes global du même domaine
+- Groupes universel d'autre domaines
+
+### Scope global
+Le scope global peut être membre d'un groupe avec un scope domaine local ou universel de n'importe quel autre domaine.
+Dans le groupe de scope global on ne peut que ajouter des utilisateurs venant du même domaine où le groupe a été crée.
+
+### Scope universl
+Le scope universel, comme le scope global, peut être membre d'un groupe avec un scope domaine local ou univesel venant de n'importe quel autre demaine. Mais avec le scope univesel, on peut ajouter des utilisateurs venant de n'importe quel domaine, pas seulement celui dans lequel le groupe a été crée.
+
+Avec ce scope, on peut définir des rôles et gérer des resources réparties sur plusieurs domaines.
+
+Les groups universels sont publiés dans les "global catalogs"
+
 ## Sources
 ### Q1
 1. discussion sur un forum developpez.com d'avril 2007. https://www.developpez.net/forums/d536964/systemes/windows/windows-serveur/faire-difference-entre-groupe-unite-d-organisation/, consulté le 9/10/2023
@@ -70,9 +104,15 @@ En somme, les GPO facilitent la gestion des configurations système, des applica
 5. [Zoom sur les stratégies de groupes](https://neptunet.fr/gpo/), Admin, 29 aout 2019, consulté le 10/10/2023 à 13h17
 6. [Que sont la stratégie de groupe et les objets de stratégie de groupe (GPO) ?](https://blog.netwrix.fr/2020/09/02/que-sont-la-strategie-de-groupe-et-les-objets-de-strategie-de-groupe-gpo/), Thomas Limpens, 17 octobre 2022, consulté le 10/10/2023 à 13h30
 7. [Créer une stratégie de mot de passe via GPO et PSO : le tuto complet !](https://www.appvizer.fr/magazine/services-informatiques/securite-informatique/gpo-mot-de-passe), Jennifer Montérémal, 25/07/2022, consulté le 10/10/2023 à 14h
+
 ### Q3
-1. tmp
+1. https://www.youtube.com/watch?v=Pq7ImLexsTE
+2. https://www.youtube.com/watch?v=UyGvodJQx_o
+3. https://www.youtube.com/watch?v=36r943pahTc
+4. https://blog.netwrix.com/2023/04/28/active-directory-security-groups-vs-distribution-groups/
+5. https://blog.netwrix.com/2023/05/09/ad-group-types-universal-groups-global-groups-domain-local-groups/
+6. https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2003/cc755692(v=ws.10)?redirectedfrom=MSDN
 
 
 ## Auteur
-Auteurs : Simon Moers, Julien Meire
+Auteurs : Simon Moers, Julien Meire, Gendebien Jonas
