@@ -8,14 +8,14 @@ Le but ici est de créer des OU et un utilisateur pour pouvoir ensuite gérer l'
 
 </details>
 
+<details>
 <summary>2. Faire un clic droit et cliquer sur <em>Organizational Unit</em> et ensuite <em>New</em> pour créer notre première OU. Dans notre cas on créer 3 OU: <em>utilisateurs</em>, <em>groupes</em> et <em>ordinateurs</em></summary>
-
 
 ![image](https://github.com/mux99/Admin-3/assets/92318644/bbcf3e99-8945-46f2-995e-867744c2b751)
 
 </details>
 
-</details>
+<details>
 
 <summary>3. Lui attribuer un nom et sélectionner la checkbox en dessous</summary>
 
@@ -24,7 +24,7 @@ Le but ici est de créer des OU et un utilisateur pour pouvoir ensuite gérer l'
 
 </details>
 
-</details>
+<details>
 
 <summary>4. On peut voir ci dessous que notre OU <em>utilisateurs</em> à bien été créer</summary>
 
@@ -36,7 +36,7 @@ Le but ici est de créer des OU et un utilisateur pour pouvoir ensuite gérer l'
 ## Création d'un utilisateur dans l'OU
 Nous allons maintenant créer un utlisateur dans l'OU pour pouvoir ensuite l'ajouter dans un groupe d'OU et gérer différents appareils
 
-</details>
+<details>
 
 <summary>1. Sélectionner l'OU créer auparavant. Clic droit et <em>New</em> ensuite <em>User</em> car on veut créer un nouvel utilisateur pour cette étape</summary>
 
@@ -44,7 +44,7 @@ Nous allons maintenant créer un utlisateur dans l'OU pour pouvoir ensuite l'ajo
 
 </details>
 
-</details>
+<details>
 
 <summary>2. Mettre en place le mot de passe et sélectionner la checkbox <em>Password never expires</em> pour la facilitée </summary>
 
@@ -53,7 +53,7 @@ Nous allons maintenant créer un utlisateur dans l'OU pour pouvoir ensuite l'ajo
 
 </details>
 
-</details>
+<details>
 
 <summary>3. Mettre en place le mot de passe et sélectionner la checkbox <em>Password never expires</em> pour la facilitée </summary>
 
@@ -64,7 +64,7 @@ Nous allons maintenant créer un utlisateur dans l'OU pour pouvoir ensuite l'ajo
 
 ## Créer un groupe
 
-</details>
+<details>
 
 <summary>1. Mettre en place le mot de passe et sélectionner la checkbox <em>Password never expires</em> pour la facilitée </summary>
 
