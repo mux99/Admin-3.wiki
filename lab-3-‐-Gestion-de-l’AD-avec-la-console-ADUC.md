@@ -17,7 +17,7 @@ Le but ici est de créer des OU et un utilisateur pour pouvoir ensuite gérer l'
 
 <details>
 
-<summary>3. Lui attribuer un nom et sélectionner la checkbox en dessous</summary>
+<summary>3. Leur attribuer un nom (voir étape 2) et sélectionner la checkbox en dessous</summary>
 
 
 ![image](https://github.com/mux99/Admin-3/assets/92318644/496aa959-1be6-4fcf-bdc2-1594b166cafd)
@@ -33,12 +33,12 @@ Le but ici est de créer des OU et un utilisateur pour pouvoir ensuite gérer l'
 
 </details>
 
-## Création d'un utilisateur dans l'OU
+## Création d'un utilisateur dans l'OU "utlisateurs"
 Nous allons maintenant créer un utlisateur dans l'OU pour pouvoir ensuite l'ajouter dans un groupe d'OU et gérer différents appareils
 
 <details>
 
-<summary>1. Sélectionner l'OU créer auparavant. Clic droit et <em>New</em> ensuite <em>User</em> car on veut créer un nouvel utilisateur pour cette étape</summary>
+<summary>1. Sélectionner l'OU <em>utilisateurs</em>. Clic droit et <em>New</em> ensuite <em>User</em> car on veut créer un nouvel utilisateur pour cette étape</summary>
 
 ![image](https://github.com/mux99/Admin-3/assets/92318644/e62d5b02-7809-4f85-821d-4e2d7e064f7b)
 
@@ -66,9 +66,75 @@ Nous allons maintenant créer un utlisateur dans l'OU pour pouvoir ensuite l'ajo
 
 <details>
 
-<summary>1. Mettre en place le mot de passe et sélectionner la checkbox <em>Password never expires</em> pour la facilitée </summary>
+<summary>1. Créer un nouveau groupe dans l'OU <em>groupes</em>. Cliquer sur <em>New</em> ensuite <em>Group</em> </summary>
 
 
-![image](https://github.com/mux99/Admin-3/assets/92318644/7cf7da21-64df-4703-9fdd-9c9317f1fe65)
+![image](https://github.com/mux99/Admin-3/assets/92318644/22d869fe-4eef-4bba-a7dc-89a9a0154978)
+
+</details>
+
+<details>
+
+<summary>2. on choisit sécurity group car on ne sait pas a quel point on va devoir gerer le groupe que l'on créer et c'est en général le type le plus utilisé.</summary>
+
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/a8c01e0e-1750-4f25-9677-eece7681a8a0)
+
+</details>
+
+## Ajouter un utilisateur à un groupe
+<details>
+
+<summary>1. Sélectionner l'utilisateur à ajouté dans un groupe et cliquer sur <em>Add to a group</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/4a0644b3-bbf5-4ad3-8b4f-0afeed13a936)
+
+</details>
+
+<details>
+
+<summary>2. Sélectionner le type d'objet.</summary>
+
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/505ff215-7147-4561-bcfc-ce2e00a4493b)
+
+
+</details>
+
+<details>
+
+<summary>3. Sélectionner le groupe correspondant en entrant le nom du groupe et <em>Check Names</em> pour s'assurer que le groupe existe .</summary>
+
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/eb1def92-0918-4024-a453-aec0b23ca571)
+
+
+</details>
+
+<details>
+<summary>3. Sélectionner le groupe correspondant en entrant le nom du groupe et <em>Check Names</em> pour s'assurer que le groupe existe .</summary>
+
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/eb1def92-0918-4024-a453-aec0b23ca571)
+
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/aec57b26-77fa-4960-acb3-bcda0528fabc)
+
+
+
+</details>
+
+## Configuration AD et vérification
+<details>
+<summary>1. Revenir sur le poste windows client.</summary>
+
+
+</details>
+
+<details>
+<summary>2. Configurer le serveur AD comme serveur DNS. On change le groupe domain par dans notre cas <em>mycompany.local</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/12407ac3-7db8-4e73-89d4-6ff720244f67)
+
 
 </details>
