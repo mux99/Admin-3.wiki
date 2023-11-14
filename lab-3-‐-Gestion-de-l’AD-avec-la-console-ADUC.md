@@ -139,6 +139,42 @@ Nous allons maintenant créer un utlisateur dans l'OU pour pouvoir ensuite l'ajo
 
 </details>
 
+## Vérification et changement d'OU
+<details>
+<summary>1. Après redémarrage de l'appareil windows-client, s'assurer que le windows-client se trouve dans le OU Computer.local</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/64974fa6-5ae9-48b8-88d6-d0c4adea4995)
+
+
+</details>
+
+<details>
+<summary>2. Clic droit sur le computer windows-client et ensuite cliquer sur <em>Move</em> </summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/707a35e3-da35-4186-bffa-2495c590996f)
+
+
+</details>
+
+<details>
+<summary>3. Sélectinoner le OU ou déplacé le windows-server, dans notre cas nous le voulons dans <em>ordinateurs</em> </summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/2a0955ed-d210-4d41-90c1-eed5d8322da4)
+
+
+</details>
+
+Il faut maintenant s'assurer que notre Windows Client se trouve bien dans son nouvel OU
+<details>
+<summary>4. Sélectinoner le OU <em>ordinateurs</em> et remarquer la présence du client windows </summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/594667b6-140f-432d-bfc7-6d3f949aa135)
+
+
+</details>
+
+
+
 
 ## Auteur
 Auteurs : Simon Moers, Meire Julien
