@@ -173,9 +173,24 @@ Il faut maintenant s'assurer que notre Windows Client se trouve bien dans son no
 
 </details>
 
-## Connexion sur le poste client avec le compte admin du domaine.
+## Connexion sur le poste client avec le compte admin du domaine. (+ vérification)
+
+ps: pour connaitre le compte de connexion, il suffit depuis la console aduc dans les utilisateurs -> clic droit sur le user <em>propriété</em> et se déplacer dans l'onglet <em>Account</em>.
+<details>
+<summary>1. Se connecter au compte clien créer auparavant. Dans notre cas c'est le compte <em>smoers</em> </summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/9c1c2e21-9061-425b-a546-4886d6891abd)
 
 
+</details>
+
+<details>
+<summary>2. taper dans le powershell la commande <em>whoami</em> pour s'assurer que vous êtes conencté avec le compte en question </summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/da95a1fb-711f-429a-a15c-64e6ca9e61f4)
+
+
+</details>
 
 
 ## Auteur
