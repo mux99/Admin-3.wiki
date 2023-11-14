@@ -173,6 +173,8 @@ Il faut maintenant s'assurer que notre Windows Client se trouve bien dans son no
 
 </details>
 
+## Connexion sur le poste client avec le compte admin du domaine.
+
 
 
 
