@@ -10,6 +10,7 @@
 
 ### modifier automatiquement des informations sur des comptes utilisateur
 
-## Auteurs
+## Auteur
+Auteurs : Simon Moers,
 
 
