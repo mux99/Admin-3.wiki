@@ -180,24 +180,20 @@ Pour trouver votre nom d'utilisateur, utilisez la commande "whoami" dans votre i
 </details>
 
 <details>
-<summary>6. Pour vérifier la validation de cette étape, déconnecter vous puis connecter vous avec votre compte utilisateur et plus votre compte administrateur, cela validera que votre utilisateur est bien créé et peut se connecter</summary>
+<summary>7. Se connecter avec l'ip du serveur via remote desktop depuis windows</summary>
 
-![image](https://github.com/mux99/Admin-3/assets/71373002/9ac43c0b-8972-44b8-b587-ed8cf7ebb497)
+![image](https://github.com/mux99/Admin-3/assets/71373002/68e7db19-8122-47da-a4a2-228aa2938fbe)
+
 </details>
 
 <details>
-<summary>7. Se connecter à son hyperviseur (hyp02) </summary>
+<summary>8. Ensuite se connecter à son hyperviseur (hyp02) et lancer l'application remote desktop sur son windows. Taper l'ip de la machine windows server et le mot de passe du compte sur lequel se connecter </summary>
 
 ![image](https://github.com/mux99/Admin-3/assets/71373002/d2dd2970-4be9-417c-bc6f-1d9c60e7da3c)
 
 </details>
 
-<details>
-<summary>8. Ensuite se connecter avec l'ip du serveur via remote desktop depuis windows</summary>
 
-![image](https://github.com/mux99/Admin-3/assets/71373002/68e7db19-8122-47da-a4a2-228aa2938fbe)
-
-</details>
 
 <details>
 <summary>9. Si tout s'est bien passé, vous pourrez vous connecter à distance</summary>
