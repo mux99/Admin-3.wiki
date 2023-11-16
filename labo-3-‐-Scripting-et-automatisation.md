@@ -8,7 +8,7 @@ La création des scripts est éffectuée en powershell pour rendre facile l'int�
 ![image](https://github.com/mux99/Admin-3/assets/92318644/bacc3689-3fca-46b2-835c-33b5649e16a3)
 </details>
 
-### créer automatiquement des comptes utilisateurs Active Directory
+### Créer automatiquement des comptes utilisateurs Active Directory
 Le but est de créer automatiquement des comptes utilisateurs d'après un CSV en donnant le Nom, Prenom et la fonction de la personne.
 Le mot de passe sera ensuite généré aléatoirement et l'utilisateur devra le changé à sa première connexion. Le nom d'utilisateur de la personne sera généré d'après l'initiale de son prénom et son nom de famille.
 
@@ -104,7 +104,7 @@ Il faut ensuite un fichier <em>create.Ccsv</em> avec les valeurs demandées divi
 "Fabrice";"Duchene";"Comptable,";
 ```
 
-### désactiver automatiquement des comptes utilisateurs AD
+### Désactiver automatiquement des comptes utilisateurs AD
 L'objectif est de rendre facile et permettre de désactiver des comptes utilisateurs en grande quantité d'après un fichier *csv* en une fois. Il sera possible aussi de faire l'inverse via un deuxième script powershell.
 
 Le script permettant de désactiver des comptes utilisateurs AD est nommé <em>disable.ps1</em> et le fichier csv est <em>disable.csv</em> dans le dossier <em>disable-users</em>.
@@ -178,7 +178,7 @@ foreach ($Utilisateur in $CSVData) {
 NomUtilisateur
 ``` 
 
-### modifier automatiquement des informations sur des comptes utilisateur
+### Modifier automatiquement des informations sur des comptes utilisateur
 Pour mettre à jour des informations de compte utilisateur, il est nécessaire de créer un fichier CSV avec les différentes informations à mettre à jour. Le mot de passe peut être changé via ce script.
 
 Nous avons pour celaun fichier powershell <em>modify.ps1</em> et un fichier <em>modify.csv</em> qui permet de renseigner l'utilisateur et modifier les valeurs (nom d'utilisateur, Déscription, Bureau, Téléphone et mot de passe) .
