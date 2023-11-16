@@ -279,7 +279,7 @@ Dans cet étape nous allons automatiser le script permettant de créer un ou plu
 ### Vérification
 Pour tester le lancement du script, il est possible de <em>run</em> la tâche directement et d'ajouter des utilisateurs dans le fichier csv pour vérifier que les utilisateurs sont créer après le lancement de la tâche.
 
-## Auteur
+## Auteurs
 Auteurs : Simon Moers
 
 
