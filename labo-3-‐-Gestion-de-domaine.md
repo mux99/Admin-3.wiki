@@ -207,4 +207,4 @@ Pour trouver votre nom d'utilisateur, utilisez la commande "whoami" dans votre i
 </details>
 
 ## Auteurs
-Auteurs : Simon Moers
+Auteurs : Julien Meire, Simon Moers
