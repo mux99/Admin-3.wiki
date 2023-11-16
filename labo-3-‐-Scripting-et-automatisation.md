@@ -1,5 +1,5 @@
 ## Creation de scripts
-La création des scripts est éffectuée en powershell pour rendre facile l'intégration à windows server et éviter l'installation de python et packages supplémentaires.
+La création des scripts est éffectuée en powershell pour rendre facile l'intégration à windows server et éviter l'installation de python et packages supplémentaires. Une possibilitée est d'installer un éditeur de texte tel que *Visual studio code* ou *sublim text* afin de rendre plus estétique la configuration de vos codes.
 
 <details>
 <summary>Voici les dossiers et fichiers à créer dans un dossier <em>/Scripts</em> de votre PC (C:\Scripts)</summary>
@@ -14,13 +14,106 @@ Le mot de passe sera ensuite généré aléatoirement et l'utilisateur devra le 
 
 Premièrement il faut créer un fichier powershell <em>create.ps1</em> ou l'on créer les différents utilisateurs s'ils ne sont pas déja créer dans l'ADUC <em>utilisateurs</em>.
 
+**create.ps1**
+```
+$CSVFile = "C:\Scripts\create-users\create.csv"
+$CSVData = Import-CSV -Path $CSVFile -Delimiter ";" -Encoding UTF8
 
+# Generate password with special characters and length = 12
+function Generate-RandomPassword {
+    param (
+        [int]$length
+    )
+
+    $upperCaseChars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+    $lowerCaseChars = 'abcdefghijklmnopqrstuvwxyz'
+    $numericChars = '0123456789'
+    $specialChars = '!,:§&-*=+<>'
+
+    $password = ''
+
+    # password requirements
+    $password += $upperCaseChars | Get-Random -Count 1
+    $password += $lowerCaseChars | Get-Random -Count 1
+    $password += $numericChars | Get-Random -Count 1
+    $password += $specialChars | Get-Random -Count 1
+
+    # Generate other characters at the end of the password
+    $remainingLength = $length - 4
+    $validChars = $upperCaseChars + $lowerCaseChars + $numericChars + $specialChars
+    $random = 1..$remainingLength | ForEach-Object { Get-Random -Maximum $validChars.Length }
+    $password += -join ($random | ForEach-Object { $validChars[$_] })
+
+    # Mix characters
+    $password = -join ($password.ToCharArray() | Get-Random -Count $password.Length)
+
+    # Make sur of the length
+    $password = $password.Substring(0, $length)
+
+    return $password
+}
+
+Foreach($Utilisateur in $CSVData){
+
+    $UtilisateurPrenom = $Utilisateur.Prenom
+    $UtilisateurNom = $Utilisateur.Nom
+    $UtilisateurLogin = ($UtilisateurPrenom).Substring(0,1) + "." + $UtilisateurNom
+    $UtilisateurEmail = "$UtilisateurLogin@mycompany.local"
+    $UtilisateurFonction = $Utilisateur.Fonction
+
+    # User exist in the AD ?
+    if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurLogin}) {
+        Write-Warning "L'identifiant $UtilisateurLogin existe déjà dans l'AD"
+    }
+    else {
+        $UtilisateurMotDePasse = Generate-RandomPassword -Length 12
+        $Utilisateur | Add-Member -MemberType NoteProperty -Name "MotDePasse" -Value $UtilisateurMotDePasse -Force
+
+        New-ADUser -Name "$UtilisateurNom $UtilisateurPrenom" `
+                    -DisplayName "$UtilisateurNom $UtilisateurPrenom" `
+                    -GivenName $UtilisateurPrenom `
+                    -Surname $UtilisateurNom `
+                    -SamAccountName $UtilisateurLogin `
+                    # login
+                    -UserPrincipalName "$UtilisateurLogin@mycompany.local" `
+                    -EmailAddress $UtilisateurEmail `
+                    -Title $UtilisateurFonction `
+                    # Path to the OU
+                    -Path "OU=utilisateurs,DC=mycompany,DC=local" `
+                    -AccountPassword (ConvertTo-SecureString $UtilisateurMotDePasse -AsPlainText -Force) `
+                    -ChangePasswordAtLogon $true `
+                    -Enabled $true
+
+        Write-Output "Création de l'utilisateur : $UtilisateurLogin ($UtilisateurNom $UtilisateurPrenom)"
+    }
+}
+
+# Export CSV
+$CSVData | Export-Csv -Path $CSVFile -Delimiter ";" -Encoding UTF8 -NoTypeInformation
+```
+
+Il faut ensuite un fichier <em>create.Ccsv</em> avec les valeurs demandées divisées par le caractère <em>""</em>. il permettra de créer les users ajouté s'ils n'existent pas déja.
+
+**create.csv**:
+```
+"Prenom";"Nom";"Fonction";"MotDePasse"
+"Simon";"Moers";"Directeur";
+"Julien";"Meire";"Architecte";
+"Maxime";"Dourov";"Developpeur";
+"Jonas";"Gendebien";"Engineer";
+"Fabrice";"Duchene";"Comptable,";
+```
 
 ### désactiver automatiquement des comptes utilisateurs AD
+L'objectif est de rendre facile et permettre de désactiver des comptes utilisateurs en grande quantité d'après un fichier *csv* en une fois. Il sera possible aussi de faire l'inverse via un deuxième script powershell.
+
+Le script permettant de désactiver des comptes utilisateurs AD est nommé <em>disable.ps1</em> et le fichier csv est <em>disable.csv</em> dans le dossier <em>disable-users</em>.
 
 ### Débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de tentatives de login erroné
 
 ### modifier automatiquement des informations sur des comptes utilisateur
+
+## Vérifications
 
 ## Automatisation
 
