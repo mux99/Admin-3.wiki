@@ -226,6 +226,16 @@ NomUtilisateur;Description;Bureau;Telephone;MotDePasse
 ```
 
 ## Vérifications
+<details>
+
+<summary>Pour vérifier chaques étapes, il suffit de se rendre dans l'application <em>Active Directory and Computers</em> et tester les différents scripts en les lancant et ensuite ajouter ou changer des valeurs pour observer qu'il fonctionne.</summary>
+
+
+exemple: création d'utilisateurs via le script:
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/09d51509-224f-44b1-9af1-21ef3140cb33)
+
+</details>
 
 ## Automatisation
 
