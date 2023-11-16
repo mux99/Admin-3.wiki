@@ -1,4 +1,5 @@
 # Acces aux gpo
+Dans cette étape, on va accéder et modifier les paramètres du (GPO) pour configurer le service de temps Windows.
 
 <details>
 <summary>1. Dans la barre de recherche, tapez GPO et sélectionner l'option "Edit group policy"</summary>
@@ -89,6 +90,7 @@ EventLogFlags : 1
 </details>
 
 # Stratégie de mot de passe
+Cette section concerne la configuration des stratégies de mot de passe à l'aide de GPO. Ca nous permet d'ajuster les paramètres de mot de passe selon nos besoins.
 
 <details>
 <summary>1. retourner dans les configurations GPO et cette fois-ci, choisissez "Windows Settings" dans "Computer Configuration</summary>
@@ -131,6 +133,8 @@ Beaucoup de champs sont bloquées mais vous pouvez cependant tout de même modif
 </details>
 
 # Configuration joignabilité RDP
+L'objectif de cette étape est de configurer la possibilité de se connecter à distance à un ordinateur graçe au Bureau à distance (RDP). D'abord on va autoriser les utilisateurs qui peuvent se connecter à distance et configurer les paramètre du protocole sur le serveur. On va après effectuer une connexion à distance via l'adresse IP de la machine Windows Server.
+
 
 <details>
 <summary>1. Taper "remote" dans la barre de recherche des configurations et sélectionnez "Allow remote connections to this computer"</summary>
