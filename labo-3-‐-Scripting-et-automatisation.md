@@ -263,11 +263,21 @@ Dans cet étape nous allons automatiser le script permettant de créer un ou plu
 
 
 <details>
-<summary>4. Dans l'onglet Trigger, Cliquer sur <em>New Trigger</em> et sélectionner <em>At startup</em> dans la liste déroulante</em> afin que  la tâche se lance au démarrage du serveur. Pour que la tâche se lance toutes les heures, il faut sélectionner <em>repeat task every: 1 hour</em> et ensuite <em>for duration indefinitely</em> </summary>
+<summary>4. Dans l'onglet <em>Trigger</em>, Cliquer sur <em>New Trigger</em> et sélectionner <em>At startup</em> dans la liste déroulante</em> afin que  la tâche se lance au démarrage du serveur. Pour que la tâche se lance toutes les heures, il faut sélectionner <em>repeat task every: 1 hour</em> et ensuite <em>for duration: indefinitely</em>. Dernièrement il faut s'assurer que la case <em>Enabled</em> est cochée pour que la tâche soit activée. </summary>
 
-![image](https://github.com/mux99/Admin-3/assets/92318644/30d52bfd-b693-4e33-8863-3e2119f02528)
+![image](https://github.com/mux99/Admin-3/assets/92318644/eb115e22-f7a3-4554-8625-2ba1b0e911af)
 
 </details>
+
+<details>
+<summary>5. Dans l'onglet <em>Actions</em>  sélectionner l'action <em>Start a program</em>. En dessous, sélectioner le chemin de l'applicatoon powershell qui devrait être <em>C:\\Windows\System32\PowerShell\v1.0\PowerShell</em>. Au niveau des arguments, AJoutez le chemin du script powershell <em>create.ps1</em>. Sur la ligne <em>Start in (optional)</em>, sélectionner le chemin du dossier du script</summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/bbe8e225-0334-4c37-ba39-dc752dee41d5)
+
+</details>
+
+### Vérification
+Pour tester le lancement du script, il est possible de <em>run</em> la tâche directement et d'ajouter des utilisateurs dans le fichier csv pour vérifier que les utilisateurs sont créer après le lancement de la tâche.
 
 ## Auteur
 Auteurs : Simon Moers
