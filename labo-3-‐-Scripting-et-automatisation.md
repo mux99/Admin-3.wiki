@@ -238,6 +238,36 @@ exemple: création d'utilisateurs via le script:
 </details>
 
 ## Automatisation
+Dans cet étape nous allons automatiser le script permettant de créer un ou plusieurs utilisateurs d'après un fichier csv. Le but est que ce script tourne toute les heures quand la machine windows-server est allumée pour mettre à jour les utilisateurs si certains utilisateurs ont été ajoutés. Pour faire cela il va falloir créer une tâche dans windows-server.
+
+<details>
+<summary>1. Lancer l'application task scheduler qui permet d'organiser et de prédefinir des taches. en executant les touches <em>windows+R</em> et en tapant <em>taskschd.msc</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/aeeb5dea-a1f4-45ea-8979-a1c792f01421)
+
+</details>
+
+<details>
+<summary>2. CLic droit sur Task Scheduler et cliquer sur <em>Create Task...</em></summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/54200639-add6-4415-8226-92d343c8ea5e)
+
+</details>
+
+<details>
+<summary>3. Dans l'onglet général, informer le nom de la tâche et la déscription. Il ne faut pas oublier de cocher la case <em>Run wether user is logged or not</em> et cocher en dessous la case <em>Run with highest privileges</em>. Sélectionner la version windows-server 2022 sur la ligne <em>configure for</em> </summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/30d52bfd-b693-4e33-8863-3e2119f02528)
+
+</details>
+
+
+<details>
+<summary>4. Dans l'onglet Trigger, Cliquer sur <em>New Trigger</em> et sélectionner <em>At startup</em> dans la liste déroulante</em> afin que  la tâche se lance au démarrage du serveur. Pour que la tâche se lance toutes les heures, il faut sélectionner <em>repeat task every: 1 hour</em> et ensuite <em>for duration indefinitely</em> </summary>
+
+![image](https://github.com/mux99/Admin-3/assets/92318644/30d52bfd-b693-4e33-8863-3e2119f02528)
+
+</details>
 
 ## Auteur
 Auteurs : Simon Moers
