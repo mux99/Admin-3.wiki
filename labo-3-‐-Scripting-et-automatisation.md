@@ -179,6 +179,51 @@ NomUtilisateur
 ``` 
 
 ### modifier automatiquement des informations sur des comptes utilisateur
+Pour mettre à jour des informations de compte utilisateur, il est nécessaire de créer un fichier CSV avec les différentes informations à mettre à jour. Le mot de passe peut être changé via ce script.
+
+Nous avons pour celaun fichier powershell <em>modify.ps1</em> et un fichier <em>modify.csv</em> qui permet de renseigner l'utilisateur et modifier les valeurs (nom d'utilisateur, Déscription, Bureau, Téléphone et mot de passe) .
+
+**modify.ps1**
+```
+# Path to CSV
+$CSVFile = "C:\Scripts\modify users\modify.csv"
+
+# Import data from CSV
+$CSVData = Import-CSV -Path $CSVFile -Delimiter ";" -Encoding UTF8
+
+foreach ($Utilisateur in $CSVData) {
+    $UtilisateurLogin = $Utilisateur.NomUtilisateur
+    $UtilisateurAD = Get-ADUser -Filter {SamAccountName -eq $UtilisateurLogin}
+
+    # If user exists
+    if ($UtilisateurAD) {
+        Update differents values
+        if ($Utilisateur.Description) {
+            Set-ADUser -Identity $UtilisateurLogin -Description $Utilisateur.Description
+            Write-Output "Description mise à jour pour $UtilisateurLogin"
+        }
+        if ($Utilisateur.Bureau) {
+            Set-ADUser -Identity $UtilisateurLogin -Office $Utilisateur.Bureau
+            Write-Output "Bureau mis à jour pour $UtilisateurLogin"
+        }
+        if ($Utilisateur.Telephone) {
+            Set-ADUser -Identity $UtilisateurLogin -OfficePhone $Utilisateur.Telephone
+            Write-Output "Numéro de téléphone mis à jour pour $UtilisateurLogin"
+        }
+        if ($Utilisateur.MotDePasse) {
+            Set-ADAccountPassword -Identity $UtilisateurLogin -NewPassword (ConvertTo-SecureString -AsPlainText $Utilisateur.MotDePasse -Force) -Reset
+            Write-Output "Mot de passe mis à jour pour $UtilisateurLogin"
+        }
+    } else {
+        Write-Warning "L'utilisateur $UtilisateurLogin n'a pas été trouvé dans Active Directory."
+    }
+}
+```
+
+**modify.csv**
+```
+NomUtilisateur;Description;Bureau;Telephone;MotDePasse
+```
 
 ## Vérifications
 
