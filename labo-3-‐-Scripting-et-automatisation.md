@@ -12,7 +12,7 @@ La création des scripts est éffectuée en powershell pour rendre facile l'int�
 Le but est de créer automatiquement des comptes utilisateurs d'après un CSV en donnant le Nom, Prenom et la fonction de la personne.
 Le mot de passe sera ensuite généré aléatoirement et l'utilisateur devra le changé à sa première connexion. Le nom d'utilisateur de la personne sera généré d'après l'initiale de son prénom et son nom de famille.
 
-Premièrement il faut créer un fichier powershell <em>create.ps1</em> ou l'on créer les différents utilisateurs s'ils ne sont pas déja créer dans l'ADUC <em>utilisateurs</em>.
+Premièrement il faut créer un fichier powershell <em>create.ps1</em> ou l'on créer les différents utilisateurs s'ils ne sont pas déja créer dans l'ADUC <em>utilisateurs</em>. Ils sont dans le dossiers <em>create-users</em>
 
 **create.ps1**
 ```
@@ -108,6 +108,38 @@ Il faut ensuite un fichier <em>create.Ccsv</em> avec les valeurs demandées divi
 L'objectif est de rendre facile et permettre de désactiver des comptes utilisateurs en grande quantité d'après un fichier *csv* en une fois. Il sera possible aussi de faire l'inverse via un deuxième script powershell.
 
 Le script permettant de désactiver des comptes utilisateurs AD est nommé <em>disable.ps1</em> et le fichier csv est <em>disable.csv</em> dans le dossier <em>disable-users</em>.
+
+**disable.ps1**
+```
+# Path to CSV
+$CSVFile = "C:\Scripts\disable-users\disable.csv"
+
+# Import CSV data
+$CSVData = Import-CSV -Path $CSVFile -Delimiter ";" -Encoding UTF8
+
+foreach ($Utilisateur in $CSVData) {
+
+    # Nom d'utilisateur
+    $UtilisateurLogin = $Utilisateur.Login
+
+    # Verify if user in AD
+    if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurLogin}) {
+        # Disable account
+        Disable-ADAccount -Identity $UtilisateurLogin
+
+        Write-Output "Désactivation de l'utilisateur : $UtilisateurLogin"
+    } else {
+        Write-Warning "L'identifiant $UtilisateurLogin n'existe pas dans l'AD."
+    }
+}
+```
+
+Le fichier <em>disable.csv</em> contient les login à désactiver
+
+**disable.csv**
+```
+Login
+```
 
 ### Débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de tentatives de login erroné
 
