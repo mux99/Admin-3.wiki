@@ -1,5 +1,3 @@
-## Installer python
-
 ## Creation de scripts
 
 ### créer automatiquement des comptes utilisateurs Active Directory
