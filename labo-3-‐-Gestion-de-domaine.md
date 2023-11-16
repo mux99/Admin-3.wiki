@@ -205,3 +205,6 @@ Pour trouver votre nom d'utilisateur, utilisez la commande "whoami" dans votre i
 ![image](https://github.com/mux99/Admin-3/assets/71373002/f37b5aa0-8952-4f9d-9c80-b7aa8695a137)
 
 </details>
+
+## Auteurs
+Auteurs : Simon Moers
