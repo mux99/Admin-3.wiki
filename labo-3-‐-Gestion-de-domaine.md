@@ -1,6 +1,8 @@
 # Acces aux gpo
 Dans cette étape, on va accéder et modifier les paramètres du (GPO) pour configurer le service de temps Windows.
 
+Les stratégies de groupe (GPO) sont des fonctions de gestion permettant la gestion des ordinateurs et des utilisateurs dans un environnement Active Directory.
+
 <details>
 <summary>1. Dans la barre de recherche, tapez GPO et sélectionner l'option "Edit group policy"</summary>
 
@@ -45,48 +47,116 @@ Dans cette étape, on va accéder et modifier les paramètres du (GPO) pour conf
 
 ![image](https://github.com/mux99/Admin-3/assets/71373002/e945d587-c525-4dd2-827b-a968b39b793a)
 
-Voici des paramètres généraux à respecter
+Ces paramètres vous permettent de modifier l'écart entre l'heure de votre machine et l'heure actuelle. 
+
+Pour réinitialiser l'horloge d'un ordinateur, il faut d'abord vérifier le décalage CurrentTimeOffset, entre l'heure actuelle et l'heure de l'horloge de l'ordinateur pour déterminer si le décalage est inférieur à la valeur MaxAllowedPhaseOffset.
+
+CurrentTimeOffset ≤ MaxAllowedPhaseOffset : ajustez progressivement l'horloge de l'ordinateur en utilisant la fréquence d'horloge.
+CurrentTimeOffset > MaxAllowedPhaseOffset : réglez immédiatement l’horloge de l’ordinateur.
+Ensuite, pour ajuster l'horloge de l'ordinateur en utilisant la fréquence d'horloge, on calcule une valeur PhaseCorrection. Cet algorithme varie selon la version de Windows :
+
+Windows Server 2016 et versions ultérieures :
+
+PhaseCorrection_raw = (CurrentTimeOffset) ÷ (16 × PhaseCorrectRate × pollIntervalInSeconds)
+
+MaximumCorrection = (CurrentTimeOffset) ÷ (UpdateInterval ÷ 100)
+
+PhaseCorrection = min (PhaseCorrection_raw, MaximumCorrection)
+
+Windows Server 2012 R2 et versions antérieures :
+
+Pour obtenir la valeur SystemClockRate, vous pouvez utiliser la commande suivante et la convertir de secondes en ticks d'horloge en utilisant la formule de (secondes × 1 000 × 10 000) :
+
+PhaseCorrection = (CurrentTimeOffset) ÷ (PhaseCorrectRate × UpdateInterval)
+
+Toutes les versions de Windows utilisent la même équation finale pour vérifier PhaseCorrection :
+
+PhaseCorrection ≤ SystemClockRate ÷ 2
+
+Pour voir les valeurs SystemClockRate et pollIntervalInSeconds (mesurées en secondes), ouvrez une fenêtre d'invite de commande, puis exécutez w32tm /query /status /verbose
+
+Vous devriez obtenir quelque chose comme cela : 
 ```
-FrequencyCorrectRate : 4
-
-HoldPeriod : 5
-
-LargePhaseOffset : 50000000
-
-MaxAllowedPhaseOffset : 300
-
-MaxNegPhaseCorrection : 300
-
-MaxPosPhaseCorrection : 300
-
-PhaseCorrectRate : 1
-
-PollAdjustFactor : 5
-
-SpikeWatchPeriod : 900
-
-UpdateInterval : 30000
-
-AnnounceFlags : 5
-
-EventLogFlags : 2
-
-LocalClockDispersion : 10
-
-MaxPollInterval : 10
-
-MinPollInterval : 6
-
-CrossSiteSyncFlags : 2
-
-ResolvePeerBackoffMinutes : 15
-
-ResolvePeerBackoffMaxTimes : 7
-
-SpecialPollInterval : 3600
-
-EventLogFlags : 1
+Leap Indicator: 0(no warning)
+Stratum: 1 (primary reference - syncd by radio clock)
+Precision: -23 (119.209ns per tick)
+Root Delay: 0.0003538s
+Root Dispersion: 0.0100002s
+ReferenceId: 0x00000000 (unspecified)
+Last Successful Sync Time: 5/23/2023 7:51:39 PM
+Source: VM IC Time Synchronization Provider
+Poll Interval: 6 (64s)
+ 
+Phase Offset: -0.0000013s
+ClockRate: 0.0156250s
+State Machine: 2 (Sync)
+Time Source Flags: 3 (Authenticated Hardware )
+Server Role: 0 (None)
+Last Sync Error: 0 (The command completed successfully.)
+Time since Last Good Sync Time: 15.7344985s
 ```
+
+Le résultat de la commande présente l’intervalle d’interrogation en tics d’horloge et en secondes. Les équations utilisent la valeur mesurée en secondes. La sortie présente la fréquence d'horloge en secondes. Pour voir la valeur SystemClockRate en tics d'horloge, utilisez la formule suivante :
+
+(valeur en secondes) × 1 000 × 10 000
+
+Remplissez les paramètres du panneau de configuration avec les votre et laissez les autres paramètres à leur valeur par défaut.
+
+Voici deux exemples de ce qu'il se passe en fonction de retards différents.
+
+Prenons l'exemple d'un retard de 3 minutes , l’horloge de votre ordinateur est 11h05 et l’heure actuelle est 11h08 :
+
+PhaseCorrectRate = 1
+
+UpdateInterval = 30 000 ticks d'horloge
+
+SystemClockRate = 156 000 ticks d'horloge
+
+MaxAllowedPhaseOffset = 10 min = 600 secondes = 600 × 1 000 × 10 000 = 6 000 000 000 ticks d'horloge
+
+CurrentTimeOffset = 3 minutes = 3 × 60 × 1 000 × 10 000 = 1 800 000 000 ticks d'horloge
+
+CurrentTimeOffset est-il ≤ MaxAllowedPhaseOffset ?
+
+1 800 000 000 ≤ 6 000 000 000 = Vrai
+
+Cela correspond t-il à l'équation vu précédemment ?
+
+```
+(CurrentTimeOffset) ÷ (PhaseCorrectRate × UpdateInterval) ≤ SystemClockRate ÷ 2
+
+(1,800,000,000) ÷ (1 × 30,000) ≤ 156,000 ÷ 2
+
+60,000 ≤ 78,000 = True
+```
+Dans ce cas, l'horloge est lentement mis à jour.
+
+Mais dans un cas où le retard est supérieur, l’horloge de votre ordinateur est 11h05 et l’heure actuelle est 11h09 :
+
+PhaseCorrectRate = 1
+
+UpdateInterval = 30 000 ticks d'horloge
+
+SystemClockRate = 156 000 ticks d'horloge
+
+MaxAllowedPhaseOffset = 10 min = 600 secondes = 600 × 1 000 × 10 000 = 6 000 000 000 de ticks d'horloge
+
+CurrentTimeOffset = 4 min = 4 × 60 × 1 000 × 10 000 = 2 400 000 000 ticks d'horloge
+
+CurrentTimeOffset est-il ≤ MaxAllowedPhaseOffset ?
+
+2 400 000 000 ≤ 6 000 000 000 = Vrai
+
+```
+(CurrentTimeOffset) ÷ (PhaseCorrectRate × UpdateInterval) ≤ SystemClockRate ÷ 2
+
+2,400,000,000 ÷ (30,000 × 1) ≤ 156,000 ÷ 2
+
+80,000 ≤ 78,000 = False
+```
+
+Cette fois ci, l'équation n'est pas vérifié et l'heure est mise à jour automatiquement.
+
 </details>
 
 # Stratégie de mot de passe
