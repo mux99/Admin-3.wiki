@@ -168,3 +168,5 @@ Pour tester le lancement du script, il est possible de <em>run</em> la tâche di
 
 Ici on test de changer les valeurs du csv depuis un utilisateur du groupe HR. Si lors du lancement des scripts après lancement les utilisateurs effacé et créers sont présent/éffacé l'opération est réussie.
 
+## Auteurs
+Auteurs : Simon Moers
