@@ -164,3 +164,6 @@ partagé, pour tout les utilisateurs du domaine étant membre du groupe ‘HR’
 ![image](https://github.com/mux99/Admin-3/assets/92318644/fff7cce9-a934-491c-ad46-db4f6f2b05e3)
 
 </details>
+
+## Auteurs
+Auteurs : Simon Moers
