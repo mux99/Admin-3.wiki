@@ -8,3 +8,8 @@ Pour ces étapes, les prérequis suivants sont nécessaires :
 - Avoir développé les scripts d'automatisation demandés dans le labo 3.
 
 Ces prérequis sont essentiels pour les automatisations de ce labo.
+
+## Les différents points
+- [File sharing](https://github.com/mux99/Admin-3/wiki/Labo-4-%E2%80%90-File-saring)
+- [Execution automatique](https://github.com/mux99/Admin-3/wiki/Labo-4-%E2%80%90-Execution-automatique)
+- [Aller plus loin](https://github.com/mux99/Admin-3/wiki/Labo-4-%E2%80%90-Aller-plus-loin)
