@@ -169,8 +169,7 @@ Pour tester le lancement du script, il est possible de <em>run</em> la tâche di
 Ici on test de changer les valeurs du csv depuis un utilisateur du groupe HR. Si lors du lancement des scripts après lancement les utilisateurs effacé et créers sont présent/éffacé l'opération est réussie.
 
 # 4. Aller plus loin  
-## Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est possible
-de donner des accès en lecture seule, en lecture et écriture ainsi qu’un ‘full access’.
+## Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est possible de donner des accès en lecture seule, en lecture et écriture ainsi qu’un ‘full access’.
 Quelle est la différence entre ces trois niveaux de privilèges? 
 
 Les droits NTFS sur un dossier déterminent les actions qu'un utilisateur peut effectuer sur ce fichier ou dossier. La différence principale réside dans l'étendue des actions permises.
