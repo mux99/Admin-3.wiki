@@ -19,3 +19,6 @@ Explorateur de fichiers : Il permet de partager des dossiers ou des fichiers dir
 Gestionnaire de serveur : Il est davantage destiné aux administrateurs système. Le Gestionnaire de serveur offre des fonctionnalités avancées pour gérer plusieurs aspects d'un serveur Windows comme le partage de fichiers, les stratégies de groupe et les services de rôles. Il offre une vue plus complète sur les partages de fichiers sur le réseau, permettant une gestion plus aisé des autorisations.
 
 L'Explorateur de fichiers est plus adapté pour l'utilisation quotidienne des utilisateurs lambdas, tandis que le gestionnaire de serveur est mieux adapté pour une gestion détaillée des partages de fichiers au sein de réseaux d'entreprise plus vastes. Savoir lequel utiliser dépendra du degré de complexité requis pour la gestion des partages de fichiers.
+
+## Auteurs
+Auteurs : Julien Meire
