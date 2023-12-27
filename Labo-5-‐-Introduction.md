@@ -9,6 +9,5 @@ Pour ces étapes, les prérequis suivants sont nécessaires :
 
 ## Les différents points
 - [Configuration du 2eme hôte](https://github.com/mux99/Admin-3/wiki/Labo-5-%E2%80%90-Configuration-du-2eme-h%C3%B4te)
-- [Execution automatique](https://github.com/mux99/Admin-3/wiki/Labo-4-%E2%80%90-Execution-automatique)
 - [vCenter](https://github.com/mux99/Admin-3/wiki/Labo-5-%E2%80%90-Vcenter)
 
