@@ -28,3 +28,9 @@
 1. [Labo 4 - File sharing](https://github.com/mux99/Admin-3/wiki/Labo-4-%E2%80%90-File-saring)
 1. [Labo 4 - Execution automatique](https://github.com/mux99/Admin-3/wiki/Labo-4-%E2%80%90-Execution-automatique)
 1. [Labo 4 - Aller plus loin](https://github.com/mux99/Admin-3/wiki/Labo-4-%E2%80%90-Aller-plus-loin)
+
+--------------------------
+
+1. [Labo 5 ‐ Introduction](https://github.com/mux99/Admin-3/wiki/Labo-5-%E2%80%90-Introduction)
+1. [Labo 5 ‐ Configuration du 2eme hôte](https://github.com/mux99/Admin-3/wiki/Labo-5-%E2%80%90-Configuration-du-2eme-h%C3%B4te)
+1. [Labo 5 ‐ Vcenter](https://github.com/mux99/Admin-3/wiki/Labo-5-%E2%80%90-Vcenter)
