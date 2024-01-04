@@ -37,7 +37,7 @@
 <summary> Une fois le récapitulatif lu, cliquer sur "FINISH" </summary>
 </details>
 <details>
-<summary> Vous pourrez vérifier que la VM à bel et bien été migrer en changeant d'ESX. Ici, notre VM a migré de l'ESX 231 vers le 232 </summary>
+<summary> Vous pourrez vérifier que la VM a bel et bien été migrer en changeant d'ESX. Ici, notre VM a migré de l'ESX 231 vers le 232 </summary>
 
 ![image](https://github.com/mux99/Admin-3/assets/71373002/52af6bb0-94a0-45dd-920c-0181a9981694)
 </details>
